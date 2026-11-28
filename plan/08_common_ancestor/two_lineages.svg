@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="Arial, Helvetica, sans-serif">
+  <rect width="760" height="540" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#1b1b1b">Две родословные сходятся в одном узле</text>
+
+  <!-- общая часть: от места встречи к корню -->
+  <line x1="380" y1="86" x2="380" y2="232" stroke="#8a8a8a" stroke-width="3"/>
+  <!-- ветвь дельфина -->
+  <polyline points="330,268 190,312 190,452" fill="none" stroke="#1f5fa8" stroke-width="3"/>
+  <!-- ветвь бегемота -->
+  <polyline points="430,268 570,312 570,452" fill="none" stroke="#2e7d32" stroke-width="3"/>
+
+  <!-- корень -->
+  <rect x="270" y="50" width="220" height="36" rx="6" fill="#fff4d6" stroke="#b7791f" stroke-width="2"/>
+  <text x="380" y="73" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">cellular organisms</text>
+  <text x="505" y="73" font-size="13" fill="#555555">корень</text>
+
+  <rect x="300" y="108" width="160" height="22" fill="#ffffff"/>
+  <text x="380" y="124" text-anchor="middle" font-size="13" fill="#555555">. . . ещё 23 узла . . .</text>
+
+  <rect x="290" y="142" width="180" height="32" rx="6" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="2"/>
+  <text x="380" y="163" text-anchor="middle" font-size="14" fill="#1b1b1b">Mammalia</text>
+
+  <rect x="300" y="190" width="160" height="22" fill="#ffffff"/>
+  <text x="380" y="206" text-anchor="middle" font-size="13" fill="#555555">. . . ещё 18 узлов . . .</text>
+
+  <text x="505" y="152" font-size="13" fill="#555555">выше места встречи</text>
+  <text x="505" y="170" font-size="13" fill="#555555">родословные одинаковые:</text>
+  <text x="505" y="188" font-size="13" fill="#555555">это тоже общие предки,</text>
+  <text x="505" y="206" font-size="13" fill="#555555">но более древние</text>
+
+  <!-- место встречи -->
+  <rect x="270" y="232" width="220" height="36" rx="6" fill="#fde8e8" stroke="#c62828" stroke-width="2.5"/>
+  <text x="380" y="255" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">Whippomorpha</text>
+  <text x="258" y="255" text-anchor="end" font-size="13" fill="#1f5fa8">lineage_a[18]</text>
+  <text x="502" y="255" font-size="13" fill="#2e7d32">lineage_b[4]</text>
+  <text x="380" y="292" text-anchor="middle" font-size="13" font-weight="bold" fill="#c62828">последний общий предок</text>
+
+  <!-- ветвь дельфина: узлы -->
+  <rect x="110" y="322" width="160" height="30" rx="6" fill="#eaf2fb" stroke="#1f5fa8" stroke-width="1.5"/>
+  <text x="190" y="342" text-anchor="middle" font-size="14" fill="#1b1b1b">Cetacea</text>
+  <text x="98" y="342" text-anchor="end" font-size="13" fill="#1f5fa8">[17]</text>
+
+  <rect x="120" y="362" width="140" height="22" fill="#ffffff"/>
+  <text x="190" y="378" text-anchor="middle" font-size="13" fill="#555555">. . . 7 узлов . . .</text>
+
+  <rect x="110" y="394" width="160" height="30" rx="6" fill="#eaf2fb" stroke="#1f5fa8" stroke-width="1.5"/>
+  <text x="190" y="414" text-anchor="middle" font-size="14" fill="#1b1b1b">Delphinidae</text>
+  <text x="98" y="414" text-anchor="end" font-size="13" fill="#1f5fa8">[9]</text>
+
+  <rect x="120" y="428" width="140" height="20" fill="#ffffff"/>
+  <text x="190" y="443" text-anchor="middle" font-size="13" fill="#555555">. . . 8 узлов . . .</text>
+
+  <rect x="90" y="452" width="200" height="36" rx="6" fill="#eaf2fb" stroke="#1f5fa8" stroke-width="2"/>
+  <text x="190" y="475" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">Tursiops truncatus</text>
+  <text x="78" y="475" text-anchor="end" font-size="13" fill="#1f5fa8">[0]</text>
+  <text x="190" y="508" text-anchor="middle" font-size="13" fill="#1b1b1b">афалина: lineage_a</text>
+  <text x="190" y="526" text-anchor="middle" font-size="13" fill="#1f5fa8">до встречи 18 шагов вверх</text>
+
+  <!-- ветвь бегемота: узлы -->
+  <rect x="490" y="322" width="160" height="30" rx="6" fill="#edf7ed" stroke="#2e7d32" stroke-width="1.5"/>
+  <text x="570" y="342" text-anchor="middle" font-size="14" fill="#1b1b1b">Ancodonta</text>
+  <text x="662" y="342" font-size="13" fill="#2e7d32">[3]</text>
+
+  <rect x="490" y="362" width="160" height="30" rx="6" fill="#edf7ed" stroke="#2e7d32" stroke-width="1.5"/>
+  <text x="570" y="382" text-anchor="middle" font-size="14" fill="#1b1b1b">Hippopotamidae</text>
+  <text x="662" y="382" font-size="13" fill="#2e7d32">[2]</text>
+
+  <rect x="490" y="402" width="160" height="30" rx="6" fill="#edf7ed" stroke="#2e7d32" stroke-width="1.5"/>
+  <text x="570" y="422" text-anchor="middle" font-size="14" fill="#1b1b1b">Hippopotamus</text>
+  <text x="662" y="422" font-size="13" fill="#2e7d32">[1]</text>
+
+  <rect x="460" y="452" width="220" height="36" rx="6" fill="#edf7ed" stroke="#2e7d32" stroke-width="2"/>
+  <text x="570" y="475" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">Hippopotamus amphibius</text>
+  <text x="692" y="475" font-size="13" fill="#2e7d32">[0]</text>
+  <text x="570" y="508" text-anchor="middle" font-size="13" fill="#1b1b1b">бегемот: lineage_b</text>
+  <text x="570" y="526" text-anchor="middle" font-size="13" fill="#2e7d32">до встречи 4 шага вверх</text>
+</svg>

@@ -1,0 +1,20 @@
+# Наши животные: латинское название <TAB> русское название
+# Строки, которые начинаются с #, программа пропускает.
+Tursiops truncatus	Афалина (дельфин)
+Hippopotamus amphibius	Обыкновенный бегемот
+Carcharodon carcharias	Белая акула
+Esox lucius	Обыкновенная щука
+Felis catus	Домашняя кошка
+Panthera leo	Лев
+Canis lupus	Волк
+Homo sapiens	Человек разумный
+Pan troglodytes	Обыкновенный шимпанзе
+Passer domesticus	Домовый воробей
+Crocodylus niloticus	Нильский крокодил
+Lacerta agilis	Прыткая ящерица
+Rana temporaria	Травяная лягушка
+Apis mellifera	Медоносная пчела
+Astacus astacus	Широкопалый речной рак
+Daphnia pulex	Дафния обыкновенная
+Lumbricus terrestris	Обыкновенный дождевой червь
+Aurelia aurita	Ушастая аурелия (медуза)

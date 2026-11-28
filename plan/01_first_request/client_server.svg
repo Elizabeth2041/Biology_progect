@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#1f5fa8"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#2e7d32"/>
+    </marker>
+  </defs>
+  <rect width="760" height="300" fill="#ffffff"/>
+
+  <!-- клиент -->
+  <rect x="20" y="70" width="210" height="150" rx="10" fill="#eaf2fb" stroke="#1f5fa8" stroke-width="2"/>
+  <text x="125" y="102" text-anchor="middle" font-size="18" font-weight="bold" fill="#1b1b1b">КЛИЕНТ</text>
+  <text x="125" y="128" text-anchor="middle" font-size="14" fill="#1b1b1b">твоя программа</text>
+  <text x="125" y="148" text-anchor="middle" font-size="14" fill="#1b1b1b">на Python</text>
+  <text x="125" y="182" text-anchor="middle" font-size="13" fill="#555555">тот, кто спрашивает</text>
+  <text x="125" y="200" text-anchor="middle" font-size="13" fill="#555555">(твой компьютер)</text>
+
+  <!-- сервер -->
+  <rect x="530" y="70" width="210" height="150" rx="10" fill="#edf7ed" stroke="#2e7d32" stroke-width="2"/>
+  <text x="635" y="102" text-anchor="middle" font-size="18" font-weight="bold" fill="#1b1b1b">СЕРВЕР</text>
+  <text x="635" y="128" text-anchor="middle" font-size="14" fill="#1b1b1b">компьютер базы</text>
+  <text x="635" y="148" text-anchor="middle" font-size="14" fill="#1b1b1b">Open Tree of Life</text>
+  <text x="635" y="182" text-anchor="middle" font-size="13" fill="#555555">тот, кто отвечает</text>
+  <text x="635" y="200" text-anchor="middle" font-size="13" fill="#555555">(где-то далеко)</text>
+
+  <!-- запрос -->
+  <line x1="238" y1="110" x2="522" y2="110" stroke="#1f5fa8" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <text x="380" y="82" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f5fa8">1. ЗАПРОС</text>
+  <text x="380" y="100" text-anchor="middle" font-size="13" fill="#1b1b1b">«Расскажи о дереве жизни»</text>
+
+  <!-- ответ -->
+  <line x1="522" y1="180" x2="238" y2="180" stroke="#2e7d32" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+  <text x="380" y="202" text-anchor="middle" font-size="15" font-weight="bold" fill="#2e7d32">2. ОТВЕТ</text>
+  <text x="380" y="220" text-anchor="middle" font-size="13" fill="#1b1b1b">код 200 и текст с данными</text>
+
+  <text x="380" y="150" text-anchor="middle" font-size="13" fill="#777777">интернет</text>
+
+  <text x="380" y="270" text-anchor="middle" font-size="14" fill="#1b1b1b">Сервер никогда не начинает разговор сам: он только отвечает на запросы.</text>
+  <text x="380" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1b1b1b">Один запрос - один ответ</text>
+</svg>

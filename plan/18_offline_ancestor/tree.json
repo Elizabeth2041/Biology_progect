@@ -1,0 +1,531 @@
+{
+ "meta": {
+  "source": "Open Tree of Life",
+  "version": "opentree16.1",
+  "version_date": "2025-12-20"
+ },
+ "nodes": [
+  {
+   "id": 0,
+   "parent": null,
+   "otol": "ott691846",
+   "kind": "clade",
+   "lat": "Metazoa",
+   "ru": "Животные",
+   "desc": "Многоклеточные организмы, которые питаются готовыми органическими веществами."
+  },
+  {
+   "id": 1,
+   "parent": 0,
+   "otol": "mrcaott42ott150",
+   "kind": "clade",
+   "lat": "",
+   "ru": "",
+   "desc": ""
+  },
+  {
+   "id": 2,
+   "parent": 1,
+   "otol": "ott117569",
+   "kind": "clade",
+   "lat": "Bilateria",
+   "ru": "Билатерии (двусторонне-симметричные)",
+   "desc": "Животные, у которых правая половина тела зеркально повторяет левую."
+  },
+  {
+   "id": 3,
+   "parent": 2,
+   "otol": "mrcaott42ott49",
+   "kind": "clade",
+   "lat": "",
+   "ru": "",
+   "desc": ""
+  },
+  {
+   "id": 4,
+   "parent": 3,
+   "otol": "ott147604",
+   "kind": "clade",
+   "lat": "Deuterostomia",
+   "ru": "Вторичноротые",
+   "desc": "Вторая главная ветвь билатерий: иглокожие и хордовые."
+  },
+  {
+   "id": 5,
+   "parent": 4,
+   "otol": "ott125642",
+   "kind": "clade",
+   "lat": "Chordata",
+   "ru": "Хордовые",
+   "desc": "Животные, у которых хотя бы у зародыша есть хорда - упругий осевой стержень."
+  },
+  {
+   "id": 6,
+   "parent": 5,
+   "otol": "ott801601",
+   "kind": "clade",
+   "lat": "Vertebrata",
+   "ru": "Позвоночные",
+   "desc": "Хордовые с черепом и позвоночником."
+  },
+  {
+   "id": 7,
+   "parent": 6,
+   "otol": "ott278114",
+   "kind": "clade",
+   "lat": "Gnathostomata",
+   "ru": "Челюстноротые",
+   "desc": "Позвоночные с челюстями."
+  },
+  {
+   "id": 8,
+   "parent": 7,
+   "otol": "ott114654",
+   "kind": "clade",
+   "lat": "Euteleostomi",
+   "ru": "Костные рыбы и четвероногие",
+   "desc": "Позвоночные с костным скелетом: и костные рыбы, и все наземные позвоночные."
+  },
+  {
+   "id": 9,
+   "parent": 8,
+   "otol": "ott229562",
+   "kind": "clade",
+   "lat": "Tetrapoda",
+   "ru": "Четвероногие",
+   "desc": "Позвоночные с ногами (или те, чьи предки имели ноги)."
+  },
+  {
+   "id": 10,
+   "parent": 9,
+   "otol": "ott229560",
+   "kind": "clade",
+   "lat": "Amniota",
+   "ru": "Амниоты",
+   "desc": "Позвоночные, зародыш которых развивается внутри особых оболочек. Им не нужна вода для размножения."
+  },
+  {
+   "id": 11,
+   "parent": 10,
+   "otol": "ott244265",
+   "kind": "clade",
+   "lat": "Mammalia",
+   "ru": "Млекопитающие",
+   "desc": "Позвоночные, выкармливающие детёнышей молоком."
+  },
+  {
+   "id": 12,
+   "parent": 11,
+   "otol": "ott683263",
+   "kind": "clade",
+   "lat": "Eutheria",
+   "ru": "Плацентарные",
+   "desc": "Млекопитающие, зародыш которых долго развивается в матке и питается через плаценту."
+  },
+  {
+   "id": 13,
+   "parent": 12,
+   "otol": "ott5334778",
+   "kind": "clade",
+   "lat": "Boreoeutheria",
+   "ru": "Бореоэутерии",
+   "desc": "Большая часть плацентарных: грызуны, приматы, хищные, копытные, китообразные."
+  },
+  {
+   "id": 14,
+   "parent": 13,
+   "otol": "ott392223",
+   "kind": "clade",
+   "lat": "Laurasiatheria",
+   "ru": "Лавразиатерии",
+   "desc": "Насекомоядные, рукокрылые, хищные, копытные и китообразные. Клада установлена по ДНК."
+  },
+  {
+   "id": 15,
+   "parent": 14,
+   "otol": "mrcaott1548ott4697",
+   "kind": "clade",
+   "lat": "",
+   "ru": "",
+   "desc": ""
+  },
+  {
+   "id": 16,
+   "parent": 15,
+   "otol": "ott622916",
+   "kind": "clade",
+   "lat": "Artiodactyla",
+   "ru": "Китопарнокопытные",
+   "desc": "Парнокопытные вместе с китообразными."
+  },
+  {
+   "id": 17,
+   "parent": 16,
+   "otol": "ott7655791",
+   "kind": "clade",
+   "lat": "Whippomorpha",
+   "ru": "Бегемоты и китообразные",
+   "desc": "Бегемоты вместе с китами и дельфинами. Устоявшегося русского названия у клады нет."
+  },
+  {
+   "id": 18,
+   "parent": 17,
+   "otol": "ott698424",
+   "kind": "clade",
+   "lat": "Cetacea",
+   "ru": "Китообразные",
+   "desc": "Киты и дельфины. Произошли от наземных парнокопытных."
+  },
+  {
+   "id": 19,
+   "parent": 18,
+   "otol": "ott124230",
+   "kind": "leaf",
+   "lat": "Tursiops truncatus",
+   "ru": "Афалина (дельфин)",
+   "ott": 124230
+  },
+  {
+   "id": 20,
+   "parent": 17,
+   "otol": "ott510762",
+   "kind": "leaf",
+   "lat": "Hippopotamus amphibius",
+   "ru": "Обыкновенный бегемот",
+   "ott": 510762
+  },
+  {
+   "id": 21,
+   "parent": 15,
+   "otol": "ott44565",
+   "kind": "clade",
+   "lat": "Carnivora",
+   "ru": "Хищные",
+   "desc": "Кошки, собаки, медведи, тюлени и их родственники."
+  },
+  {
+   "id": 22,
+   "parent": 21,
+   "otol": "mrcaott4697ott6940",
+   "kind": "clade",
+   "lat": "",
+   "ru": "",
+   "desc": ""
+  },
+  {
+   "id": 23,
+   "parent": 22,
+   "otol": "ott563159",
+   "kind": "clade",
+   "lat": "Felidae",
+   "ru": "Кошачьи",
+   "desc": "Кошки, львы, тигры, рыси и другие кошки."
+  },
+  {
+   "id": 24,
+   "parent": 23,
+   "otol": "ott563166",
+   "kind": "leaf",
+   "lat": "Felis catus",
+   "ru": "Домашняя кошка",
+   "ott": 563166
+  },
+  {
+   "id": 25,
+   "parent": 23,
+   "otol": "ott563151",
+   "kind": "leaf",
+   "lat": "Panthera leo",
+   "ru": "Лев",
+   "ott": 563151
+  },
+  {
+   "id": 26,
+   "parent": 22,
+   "otol": "ott247341",
+   "kind": "leaf",
+   "lat": "Canis lupus",
+   "ru": "Волк",
+   "ott": 247341
+  },
+  {
+   "id": 27,
+   "parent": 13,
+   "otol": "ott913935",
+   "kind": "clade",
+   "lat": "Primates",
+   "ru": "Приматы",
+   "desc": "Лемуры, обезьяны и человек."
+  },
+  {
+   "id": 28,
+   "parent": 27,
+   "otol": "ott312031",
+   "kind": "clade",
+   "lat": "Homininae",
+   "ru": "Гоминины",
+   "desc": "Гориллы, шимпанзе и люди."
+  },
+  {
+   "id": 29,
+   "parent": 28,
+   "otol": "mrcaott83926ott84217",
+   "kind": "clade",
+   "lat": "",
+   "ru": "",
+   "desc": ""
+  },
+  {
+   "id": 30,
+   "parent": 29,
+   "otol": "ott770315",
+   "kind": "leaf",
+   "lat": "Homo sapiens",
+   "ru": "Человек разумный",
+   "ott": 770315
+  },
+  {
+   "id": 31,
+   "parent": 29,
+   "otol": "ott417950",
+   "kind": "leaf",
+   "lat": "Pan troglodytes",
+   "ru": "Обыкновенный шимпанзе",
+   "ott": 417950
+  },
+  {
+   "id": 32,
+   "parent": 10,
+   "otol": "ott639642",
+   "kind": "clade",
+   "lat": "Sauropsida",
+   "ru": "Завропсиды (рептилии и птицы)",
+   "desc": "Все современные рептилии вместе с птицами."
+  },
+  {
+   "id": 33,
+   "parent": 32,
+   "otol": "ott329823",
+   "kind": "clade",
+   "lat": "Sauria",
+   "ru": "",
+   "desc": ""
+  },
+  {
+   "id": 34,
+   "parent": 33,
+   "otol": "mrcaott246ott31216",
+   "kind": "clade",
+   "lat": "",
+   "ru": "",
+   "desc": ""
+  },
+  {
+   "id": 35,
+   "parent": 34,
+   "otol": "ott81461",
+   "kind": "clade",
+   "lat": "Aves",
+   "ru": "Птицы",
+   "desc": "Единственные дожившие до наших дней динозавры."
+  },
+  {
+   "id": 36,
+   "parent": 35,
+   "otol": "ott745175",
+   "kind": "leaf",
+   "lat": "Passer domesticus",
+   "ru": "Домовый воробей",
+   "ott": 745175
+  },
+  {
+   "id": 37,
+   "parent": 34,
+   "otol": "ott35864",
+   "kind": "leaf",
+   "lat": "Crocodylus niloticus",
+   "ru": "Нильский крокодил",
+   "ott": 35864
+  },
+  {
+   "id": 38,
+   "parent": 33,
+   "otol": "ott35888",
+   "kind": "clade",
+   "lat": "Squamata",
+   "ru": "Чешуйчатые",
+   "desc": "Ящерицы и змеи."
+  },
+  {
+   "id": 39,
+   "parent": 38,
+   "otol": "ott862848",
+   "kind": "leaf",
+   "lat": "Lacerta agilis",
+   "ru": "Прыткая ящерица",
+   "ott": 862848
+  },
+  {
+   "id": 40,
+   "parent": 9,
+   "otol": "ott544595",
+   "kind": "clade",
+   "lat": "Amphibia",
+   "ru": "Земноводные",
+   "desc": "Лягушки, жабы, тритоны, саламандры."
+  },
+  {
+   "id": 41,
+   "parent": 40,
+   "otol": "ott14718",
+   "kind": "leaf",
+   "lat": "Rana temporaria",
+   "ru": "Травяная лягушка",
+   "ott": 14718
+  },
+  {
+   "id": 42,
+   "parent": 8,
+   "otol": "ott773483",
+   "kind": "clade",
+   "lat": "Actinopterygii",
+   "ru": "Лучепёрые рыбы",
+   "desc": "Рыбы, плавники которых поддерживаются тонкими костными лучами."
+  },
+  {
+   "id": 43,
+   "parent": 42,
+   "otol": "ott739941",
+   "kind": "leaf",
+   "lat": "Esox lucius",
+   "ru": "Обыкновенная щука",
+   "ott": 739941
+  },
+  {
+   "id": 44,
+   "parent": 7,
+   "otol": "ott278108",
+   "kind": "clade",
+   "lat": "Chondrichthyes",
+   "ru": "Хрящевые рыбы",
+   "desc": "Акулы, скаты и химеры. Скелет хрящевой."
+  },
+  {
+   "id": 45,
+   "parent": 44,
+   "otol": "ott554297",
+   "kind": "leaf",
+   "lat": "Carcharodon carcharias",
+   "ru": "Белая акула",
+   "ott": 554297
+  },
+  {
+   "id": 46,
+   "parent": 3,
+   "otol": "ott189832",
+   "kind": "clade",
+   "lat": "Protostomia",
+   "ru": "Первичноротые",
+   "desc": "Одна из двух главных ветвей билатерий: черви, моллюски, членистоногие."
+  },
+  {
+   "id": 47,
+   "parent": 46,
+   "otol": "ott632179",
+   "kind": "clade",
+   "lat": "Arthropoda",
+   "ru": "Членистоногие",
+   "desc": "Животные с наружным скелетом из хитина и членистыми конечностями."
+  },
+  {
+   "id": 48,
+   "parent": 47,
+   "otol": "ott985906",
+   "kind": "clade",
+   "lat": "Pancrustacea",
+   "ru": "Ракообразные и насекомые",
+   "desc": "Ракообразные вместе с насекомыми. По данным ДНК насекомые - одна из ветвей ракообразных."
+  },
+  {
+   "id": 49,
+   "parent": 48,
+   "otol": "mrcaott100ott705",
+   "kind": "clade",
+   "lat": "",
+   "ru": "",
+   "desc": ""
+  },
+  {
+   "id": 50,
+   "parent": 49,
+   "otol": "ott1062253",
+   "kind": "clade",
+   "lat": "Insecta",
+   "ru": "Насекомые",
+   "desc": "Членистоногие с тремя парами ног и телом из головы, груди и брюшка."
+  },
+  {
+   "id": 51,
+   "parent": 50,
+   "otol": "ott461645",
+   "kind": "leaf",
+   "lat": "Apis mellifera",
+   "ru": "Медоносная пчела",
+   "ott": 461645
+  },
+  {
+   "id": 52,
+   "parent": 49,
+   "otol": "ott59086",
+   "kind": "leaf",
+   "lat": "Daphnia pulex",
+   "ru": "Дафния обыкновенная",
+   "ott": 59086
+  },
+  {
+   "id": 53,
+   "parent": 48,
+   "otol": "ott299971",
+   "kind": "leaf",
+   "lat": "Astacus astacus",
+   "ru": "Широкопалый речной рак",
+   "ott": 299971
+  },
+  {
+   "id": 54,
+   "parent": 46,
+   "otol": "ott941620",
+   "kind": "clade",
+   "lat": "Annelida",
+   "ru": "Кольчатые черви",
+   "desc": "Черви, тело которых состоит из повторяющихся сегментов-колец."
+  },
+  {
+   "id": 55,
+   "parent": 54,
+   "otol": "ott316441",
+   "kind": "leaf",
+   "lat": "Lumbricus terrestris",
+   "ru": "Обыкновенный дождевой червь",
+   "ott": 316441
+  },
+  {
+   "id": 56,
+   "parent": 1,
+   "otol": "ott641033",
+   "kind": "clade",
+   "lat": "Cnidaria",
+   "ru": "Стрекающие",
+   "desc": "Медузы, кораллы, актинии и гидры. У всех есть стрекательные клетки."
+  },
+  {
+   "id": 57,
+   "parent": 56,
+   "otol": "ott404481",
+   "kind": "leaf",
+   "lat": "Aurelia aurita",
+   "ru": "Ушастая аурелия (медуза)",
+   "ott": 404481
+  }
+ ]
+}

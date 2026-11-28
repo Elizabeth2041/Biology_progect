@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow-dark" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#444444"/>
+    </marker>
+  </defs>
+  <rect width="800" height="480" fill="#ffffff"/>
+  <text x="400" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#1b1b1b">Убираем проходные узлы</text>
+  <text x="200" y="56" text-anchor="middle" font-size="14" fill="#1b1b1b">было: все узлы</text>
+  <text x="620" y="56" text-anchor="middle" font-size="14" fill="#1b1b1b">стало: развилки и листья</text>
+  <line x1="200" y1="100" x2="200" y2="135" stroke="#555555" stroke-width="2" stroke-dasharray="4,4"/>
+  <line x1="200" y1="195" x2="200" y2="165" stroke="#555555" stroke-width="2"/>
+  <line x1="125" y1="255" x2="200" y2="225" stroke="#555555" stroke-width="2"/>
+  <line x1="275" y1="255" x2="200" y2="225" stroke="#555555" stroke-width="2"/>
+  <line x1="125" y1="315" x2="125" y2="285" stroke="#555555" stroke-width="2"/>
+  <line x1="275" y1="315" x2="275" y2="285" stroke="#555555" stroke-width="2"/>
+  <line x1="125" y1="375" x2="125" y2="345" stroke="#555555" stroke-width="2"/>
+  <line x1="275" y1="375" x2="275" y2="345" stroke="#555555" stroke-width="2"/>
+  <text x="200" y="92" text-anchor="middle" font-size="12" fill="#777777">к корню</text>
+  <rect x="140" y="135" width="120" height="30" rx="6" fill="#f3f3f3" stroke="#999999" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="200" y="154" text-anchor="middle" font-size="12" fill="#777777">Artiodactyla</text>
+  <rect x="140" y="195" width="120" height="30" rx="6" fill="#eaf2fb" stroke="#1f5fa8" stroke-width="2"/>
+  <text x="200" y="214" text-anchor="middle" font-size="12" fill="#1b1b1b">Whippomorpha</text>
+  <rect x="65" y="255" width="120" height="30" rx="6" fill="#f3f3f3" stroke="#999999" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="125" y="274" text-anchor="middle" font-size="12" fill="#777777">Cetacea</text>
+  <rect x="215" y="255" width="120" height="30" rx="6" fill="#f3f3f3" stroke="#999999" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="275" y="274" text-anchor="middle" font-size="12" fill="#777777">Ancodonta</text>
+  <rect x="65" y="315" width="120" height="30" rx="6" fill="#f3f3f3" stroke="#999999" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="125" y="334" text-anchor="middle" font-size="12" fill="#777777">Delphinidae</text>
+  <rect x="215" y="315" width="120" height="30" rx="6" fill="#f3f3f3" stroke="#999999" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="275" y="334" text-anchor="middle" font-size="12" fill="#777777">Hippopotamidae</text>
+  <rect x="65" y="375" width="120" height="30" rx="6" fill="#edf7ed" stroke="#2e7d32" stroke-width="2"/>
+  <text x="125" y="394" text-anchor="middle" font-size="12" font-weight="bold" fill="#1b1b1b">Афалина</text>
+  <rect x="215" y="375" width="120" height="30" rx="6" fill="#edf7ed" stroke="#2e7d32" stroke-width="2"/>
+  <text x="275" y="394" text-anchor="middle" font-size="12" font-weight="bold" fill="#1b1b1b">Бегемот</text>
+  <line x1="375" y1="240" x2="455" y2="240" stroke="#444444" stroke-width="3" marker-end="url(#arrow-dark)"/>
+  <text x="415" y="222" text-anchor="middle" font-size="12" fill="#444444">один ребёнок -</text>
+  <text x="415" y="262" text-anchor="middle" font-size="12" fill="#444444">перешагиваем</text>
+  <line x1="620" y1="100" x2="620" y2="195" stroke="#555555" stroke-width="2" stroke-dasharray="4,4"/>
+  <text x="620" y="92" text-anchor="middle" font-size="12" fill="#777777">к корню</text>
+  <line x1="555" y1="315" x2="620" y2="225" stroke="#555555" stroke-width="2"/>
+  <line x1="690" y1="315" x2="620" y2="225" stroke="#555555" stroke-width="2"/>
+  <rect x="560" y="195" width="120" height="30" rx="6" fill="#eaf2fb" stroke="#1f5fa8" stroke-width="2"/>
+  <text x="620" y="214" text-anchor="middle" font-size="12" fill="#1b1b1b">Whippomorpha</text>
+  <rect x="495" y="315" width="120" height="30" rx="6" fill="#edf7ed" stroke="#2e7d32" stroke-width="2"/>
+  <text x="555" y="334" text-anchor="middle" font-size="12" font-weight="bold" fill="#1b1b1b">Афалина</text>
+  <rect x="630" y="315" width="120" height="30" rx="6" fill="#edf7ed" stroke="#2e7d32" stroke-width="2"/>
+  <text x="690" y="334" text-anchor="middle" font-size="12" font-weight="bold" fill="#1b1b1b">Бегемот</text>
+  <rect x="40" y="435" width="22" height="14" rx="3" fill="#f3f3f3" stroke="#999999" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="70" y="447" font-size="12" fill="#1b1b1b">проходной узел: один ребёнок</text>
+  <rect x="270" y="435" width="22" height="14" rx="3" fill="#eaf2fb" stroke="#1f5fa8" stroke-width="2"/>
+  <text x="300" y="447" font-size="12" fill="#1b1b1b">точка ветвления: два ребёнка или больше</text>
+  <rect x="570" y="435" width="22" height="14" rx="3" fill="#edf7ed" stroke="#2e7d32" stroke-width="2"/>
+  <text x="600" y="447" font-size="12" fill="#1b1b1b">лист: наше животное</text>
+  <text x="400" y="470" text-anchor="middle" font-size="12" fill="#777777">Слева показаны не все проходные узлы: на самом деле их между Whippomorpha и афалиной 17.</text>
+</svg>

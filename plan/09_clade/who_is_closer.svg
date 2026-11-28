@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 566" width="760" height="566" font-family="Arial, Helvetica, sans-serif">
+  <rect width="760" height="566" fill="#ffffff"/>
+  <text x="380" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1b1b1b">Кто ближе к афалине: бегемот или акула?</text>
+
+  <!-- клада Whippomorpha -->
+  <rect x="14" y="240" width="476" height="270" rx="16" fill="#f6f0fb" stroke="#7b3fa0" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="252" y="498" text-anchor="middle" font-size="13" font-weight="bold" fill="#7b3fa0">клада Whippomorpha: предок и все его потомки</text>
+
+  <!-- ветви, не входящие в родословную афалины -->
+  <polyline points="500,148 640,200 640,432" fill="none" stroke="#8a8a8a" stroke-width="3"/>
+  <polyline points="290,292 380,340 380,432" fill="none" stroke="#8a8a8a" stroke-width="3"/>
+
+  <!-- родословная афалины -->
+  <polyline points="120,432 120,340 210,292" fill="none" stroke="#1f5fa8" stroke-width="5"/>
+  <polyline points="250,256 250,200 400,148" fill="none" stroke="#1f5fa8" stroke-width="5"/>
+  <line x1="450" y1="112" x2="450" y2="76" stroke="#1f5fa8" stroke-width="5"/>
+
+  <!-- корень -->
+  <rect x="350" y="44" width="200" height="32" rx="6" fill="#fff4d6" stroke="#b7791f" stroke-width="2"/>
+  <text x="450" y="65" text-anchor="middle" font-size="14" fill="#1b1b1b">cellular organisms</text>
+  <text x="562" y="65" font-size="13" fill="#555555">корень</text>
+  <text x="462" y="99" font-size="13" fill="#555555">ещё 16 узлов</text>
+
+  <!-- Gnathostomata -->
+  <rect x="340" y="112" width="220" height="36" rx="6" fill="#fde8e8" stroke="#c62828" stroke-width="2.5"/>
+  <text x="450" y="135" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">Gnathostomata</text>
+  <text x="328" y="127" text-anchor="end" font-size="13" font-weight="bold" fill="#1f5fa8">от афалины 44 шага</text>
+  <text x="328" y="145" text-anchor="end" font-size="13" fill="#555555">последний общий предок</text>
+  <text x="328" y="162" text-anchor="end" font-size="13" fill="#555555">афалины и акулы</text>
+
+  <!-- Whippomorpha -->
+  <rect x="150" y="256" width="200" height="36" rx="6" fill="#fde8e8" stroke="#c62828" stroke-width="2.5"/>
+  <text x="250" y="279" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">Whippomorpha</text>
+  <text x="362" y="270" font-size="13" font-weight="bold" fill="#1f5fa8">от афалины</text>
+  <text x="362" y="287" font-size="13" font-weight="bold" fill="#1f5fa8">18 шагов</text>
+  <text x="138" y="270" text-anchor="end" font-size="13" fill="#555555">последний общий</text>
+  <text x="138" y="287" text-anchor="end" font-size="13" fill="#555555">предок афалины</text>
+  <text x="138" y="304" text-anchor="end" font-size="13" fill="#555555">и бегемота</text>
+
+  <!-- листья -->
+  <rect x="30" y="432" width="180" height="40" rx="6" fill="#eaf2fb" stroke="#1f5fa8" stroke-width="2.5"/>
+  <text x="120" y="450" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">A: афалина</text>
+  <text x="120" y="466" text-anchor="middle" font-size="12" fill="#555555">Tursiops truncatus</text>
+
+  <rect x="290" y="432" width="180" height="40" rx="6" fill="#edf7ed" stroke="#2e7d32" stroke-width="2"/>
+  <text x="380" y="450" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">B: бегемот</text>
+  <text x="380" y="466" text-anchor="middle" font-size="12" fill="#555555">Hippopotamus amphibius</text>
+
+  <rect x="550" y="432" width="180" height="40" rx="6" fill="#f3f3f3" stroke="#555555" stroke-width="2"/>
+  <text x="640" y="450" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">C: белая акула</text>
+  <text x="640" y="466" text-anchor="middle" font-size="12" fill="#555555">Carcharodon carcharias</text>
+
+  <text x="132" y="392" font-size="13" fill="#1f5fa8">родословная A</text>
+
+  <text x="380" y="536" text-anchor="middle" font-size="14" fill="#1b1b1b">Поднимаемся по родословной афалины (синяя линия).</text>
+  <text x="380" y="556" text-anchor="middle" font-size="14" fill="#1b1b1b">Ветвь бегемота встречается на 18-м шаге, ветвь акулы - только на 44-м.</text>
+</svg>

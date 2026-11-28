@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" width="760" height="450" font-family="Arial, Helvetica, sans-serif">
+  <rect width="760" height="450" fill="#ffffff"/>
+  <text x="380" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#1b1b1b">Клада и группа, которая не клада</text>
+
+  <!-- клада: зелёная область вокруг ветви «костные рыбы и четвероногие» -->
+  <polygon points="400,98 645,98 705,250 705,350 240,350 240,268" fill="#edf7ed" stroke="#2e7d32" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- ветви дерева -->
+  <g stroke="#1b1b1b" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <line x1="250" y1="70" x2="110" y2="290"/>
+    <line x1="250" y1="70" x2="420" y2="130"/>
+    <line x1="420" y1="130" x2="300" y2="290"/>
+    <line x1="420" y1="130" x2="540" y2="210"/>
+    <line x1="540" y1="210" x2="470" y2="290"/>
+    <line x1="540" y1="210" x2="630" y2="290"/>
+  </g>
+
+  <!-- место разреза -->
+  <line x1="322" y1="118" x2="342" y2="78" stroke="#2e7d32" stroke-width="3" stroke-dasharray="5,4"/>
+  <text x="352" y="72" font-size="13" fill="#2e7d32">один разрез</text>
+
+  <!-- узлы -->
+  <g fill="#1b1b1b">
+    <circle cx="250" cy="70" r="6"/>
+    <circle cx="420" cy="130" r="6"/>
+    <circle cx="540" cy="210" r="6"/>
+  </g>
+  <text x="238" y="64" text-anchor="end" font-size="13" fill="#1b1b1b">Челюстноротые</text>
+  <text x="434" y="128" font-size="13" fill="#1b1b1b">Костные рыбы и четвероногие</text>
+  <text x="554" y="208" font-size="13" fill="#1b1b1b">Четвероногие</text>
+
+  <!-- «рыбы»: красный пунктир вокруг двух листьев -->
+  <ellipse cx="205" cy="312" rx="165" ry="34" fill="none" stroke="#c62828" stroke-width="2.5" stroke-dasharray="8,5"/>
+
+  <!-- листья -->
+  <g font-size="15" text-anchor="middle" fill="#1b1b1b">
+    <text x="110" y="317">акула</text>
+    <text x="300" y="317">щука</text>
+    <text x="470" y="317">лягушка</text>
+    <text x="630" y="317">человек</text>
+  </g>
+
+  <!-- подписи -->
+  <rect x="40" y="378" width="22" height="14" fill="#edf7ed" stroke="#2e7d32" stroke-width="2"/>
+  <text x="72" y="390" font-size="14" fill="#1b1b1b">Клада: предок и все его потомки. Отрезается от дерева одним разрезом.</text>
+  <rect x="40" y="408" width="22" height="14" fill="none" stroke="#c62828" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="72" y="420" font-size="14" fill="#1b1b1b">«Рыбы» - не клада: у общего предка акулы и щуки есть ещё потомки - лягушка и человек.</text>
+</svg>

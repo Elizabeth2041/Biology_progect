@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow-gray" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#555555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="640" fill="#ffffff"/>
+
+  <text x="380" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#1b1b1b">Родословная афалины - лестница от вида к корню</text>
+
+  <!-- заголовки столбцов -->
+  <text x="96" y="58" text-anchor="middle" font-size="13" fill="#555555">место в списке</text>
+  <text x="300" y="58" text-anchor="middle" font-size="13" fill="#555555">узел дерева</text>
+  <text x="470" y="58" font-size="13" fill="#555555">что это</text>
+
+  <!-- ствол -->
+  <line x1="300" y1="70" x2="300" y2="600" stroke="#8a8a8a" stroke-width="3"/>
+
+  <!-- стрелка «в прошлое» -->
+  <line x1="28" y1="590" x2="28" y2="84" stroke="#555555" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <text x="20" y="340" text-anchor="middle" font-size="13" fill="#555555" transform="rotate(-90 20 340)">вверх по списку - к всё более древним предкам</text>
+
+  <!-- корень -->
+  <rect x="180" y="70" width="240" height="34" rx="6" fill="#fff4d6" stroke="#b7791f" stroke-width="2"/>
+  <text x="300" y="92" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">cellular organisms</text>
+  <text x="96" y="92" text-anchor="middle" font-size="13" fill="#1b1b1b">lineage[61]</text>
+  <text x="440" y="92" font-size="13" fill="#1b1b1b">корень: предок всего живого</text>
+
+  <rect x="215" y="112" width="170" height="21" fill="#ffffff"/>
+  <text x="300" y="127" text-anchor="middle" font-size="13" fill="#555555">. . . ещё 5 узлов . . .</text>
+
+  <rect x="180" y="140" width="240" height="34" rx="6" fill="#edf7ed" stroke="#2e7d32" stroke-width="2"/>
+  <text x="300" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">Metazoa</text>
+  <text x="96" y="162" text-anchor="middle" font-size="13" fill="#1b1b1b">lineage[55]</text>
+  <text x="440" y="162" font-size="13" fill="#1b1b1b">животные</text>
+
+  <rect x="215" y="182" width="170" height="21" fill="#ffffff"/>
+  <text x="300" y="197" text-anchor="middle" font-size="13" fill="#555555">. . . ещё 9 узлов . . .</text>
+
+  <rect x="180" y="210" width="240" height="34" rx="6" fill="#edf7ed" stroke="#2e7d32" stroke-width="2"/>
+  <text x="300" y="232" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">Vertebrata</text>
+  <text x="96" y="232" text-anchor="middle" font-size="13" fill="#1b1b1b">lineage[45]</text>
+  <text x="440" y="232" font-size="13" fill="#1b1b1b">позвоночные</text>
+
+  <rect x="215" y="252" width="170" height="21" fill="#ffffff"/>
+  <text x="300" y="267" text-anchor="middle" font-size="13" fill="#555555">. . . ещё 7 узлов . . .</text>
+
+  <rect x="180" y="280" width="240" height="34" rx="6" fill="#edf7ed" stroke="#2e7d32" stroke-width="2"/>
+  <text x="300" y="302" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">Mammalia</text>
+  <text x="96" y="302" text-anchor="middle" font-size="13" fill="#1b1b1b">lineage[37]</text>
+  <text x="440" y="302" font-size="13" fill="#1b1b1b">млекопитающие</text>
+
+  <rect x="215" y="322" width="170" height="21" fill="#ffffff"/>
+  <text x="300" y="337" text-anchor="middle" font-size="13" fill="#555555">. . . ещё 19 узлов . . .</text>
+
+  <rect x="180" y="350" width="240" height="34" rx="6" fill="#edf7ed" stroke="#2e7d32" stroke-width="2"/>
+  <text x="300" y="372" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">Cetacea</text>
+  <text x="96" y="372" text-anchor="middle" font-size="13" fill="#1b1b1b">lineage[17]</text>
+  <text x="440" y="372" font-size="13" fill="#1b1b1b">китообразные</text>
+
+  <rect x="215" y="392" width="170" height="21" fill="#ffffff"/>
+  <text x="300" y="407" text-anchor="middle" font-size="13" fill="#555555">. . . ещё 7 узлов . . .</text>
+
+  <rect x="180" y="420" width="240" height="34" rx="6" fill="#edf7ed" stroke="#2e7d32" stroke-width="2"/>
+  <text x="300" y="442" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">Delphinidae</text>
+  <text x="96" y="442" text-anchor="middle" font-size="13" fill="#1b1b1b">lineage[9]</text>
+  <text x="440" y="442" font-size="13" fill="#1b1b1b">дельфиновые</text>
+
+  <rect x="180" y="470" width="240" height="34" rx="6" fill="#f3f3f3" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="300" y="492" text-anchor="middle" font-size="13" fill="#1b1b1b">7 узлов без названия</text>
+  <text x="96" y="492" text-anchor="middle" font-size="13" fill="#1b1b1b">lineage[2] ... [8]</text>
+  <text x="440" y="492" font-size="13" fill="#1b1b1b">развилки, которым не дали имён</text>
+
+  <rect x="180" y="518" width="240" height="34" rx="6" fill="#edf7ed" stroke="#2e7d32" stroke-width="2"/>
+  <text x="300" y="540" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">Tursiops</text>
+  <text x="96" y="540" text-anchor="middle" font-size="13" fill="#1b1b1b">lineage[1]</text>
+  <text x="440" y="540" font-size="13" fill="#1b1b1b">род афалины: ближайший предок</text>
+
+  <rect x="180" y="566" width="240" height="34" rx="6" fill="#eaf2fb" stroke="#1f5fa8" stroke-width="2"/>
+  <text x="300" y="588" text-anchor="middle" font-size="14" font-weight="bold" fill="#1b1b1b">Tursiops truncatus</text>
+  <text x="96" y="588" text-anchor="middle" font-size="13" fill="#1b1b1b">lineage[0]</text>
+  <text x="440" y="588" font-size="13" fill="#1b1b1b">сама афалина: начало списка</text>
+
+  <text x="380" y="626" text-anchor="middle" font-size="13" fill="#1b1b1b">Всего в списке 62 узла: с номерами от 0 до 61. Название есть у 29 из них.</text>
+</svg>
