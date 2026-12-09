@@ -1,259 +1,263 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Дерево родства животных - учебный проект о кладах</title>
-<meta name="description" content="Учебный проект: что такое клады, как устроено дерево родства животных и как найти последнего общего предка двух видов.">
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Клада — новая классификация живого</title>
+  <meta name="description" content="Что такое клады и как современная биология классифицирует живое по родству.">
+
+  <!-- Шрифты: Unbounded для заголовков, Manrope для текста -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header class="topbar">
-  <a class="brand" href="#top">Дерево родства животных</a>
-  <nav aria-label="Разделы">
-    <a href="#about">О проекте</a>
-    <a href="#clades">Что такое клада</a>
-    <a href="#tree">Дерево</a>
-    <a href="#ancestor">Общий предок</a>
-    <a href="#glossary">Словарь</a>
-    <a href="#sources">Источники</a>
+<!-- ========== 1. Шапка: большое фото, логотип и меню ========== -->
+<header class="hero">
+  <nav class="menu">
+    <a class="logo" href="index.html">🌿 Клада</a>
+    <div class="menu-links">
+      <a href="#about">О сайте</a>
+      <a href="#clade">Что такое клада</a>
+      <a href="#quiz">Интерактив</a>
+      <a href="tree.html">Древо жизни</a>
+    </div>
   </nav>
 </header>
 
-<main id="top">
+<!-- Маленькие фото, которые наезжают на нижний край шапки -->
+<div class="thumbs">
+  <img src="photos/chameleon.jpg" alt="Хамелеон">
+  <img src="photos/frog.jpg" alt="Лягушка на листе">
+  <img src="photos/turtle.jpg" alt="Морская черепаха">
+  <img class="wide-only" src="photos/mushroom.jpg" alt="Гриб во мху">
+  <img class="wide-only" src="photos/skull.jpg" alt="Череп динозавра">
+</div>
 
-<section class="hero">
-  <p class="eyebrow">Школьный проект по биологии</p>
-  <h1>Кто кому родственник на самом деле?</h1>
-  <p class="lead">Кит ближе к бегемоту, чем к акуле. Крокодил ближе к воробью, чем к ящерице.
-  Этот сайт объясняет, откуда учёные это знают, и показывает родство животных так, как его понимает современная наука -
-  через <strong>клады</strong>.</p>
-  <ul class="stats" id="stats" aria-label="Что есть на сайте"></ul>
-  <p class="hero-actions">
-    <a class="btn primary" href="#ancestor">Найти общего предка</a>
-    <a class="btn" href="#tree">Открыть дерево</a>
-  </p>
-</section>
+<main>
 
-<section id="about">
-  <h2>О проекте</h2>
-  <div class="cols">
+  <!-- ========== 2. Название сайта ========== -->
+  <section class="title">
+    <svg class="strokes wide-only" viewBox="0 0 120 160" aria-hidden="true">
+      <path d="M20 30 Q55 28 95 34" />
+      <path d="M18 100 Q50 70 98 58" />
+      <path d="M40 140 Q62 110 92 92" />
+    </svg>
+
     <div>
-      <p>Привычная школьная классификация - царство, тип, класс, отряд - начала складываться почти 300 лет назад.
-      Она раскладывает животных по «полкам» в основном по сходству строения. Но внешнее сходство иногда обманывает:
-      дельфин похож на акулу, хотя один из них - млекопитающее, а другая - рыба.</p>
-      <p>Сегодня учёные сравнивают ДНК и восстанавливают настоящую родословную живых существ.
-      Группы, которые при этом получаются, называют <strong>кладами</strong>. Об этом мало рассказывают в школе,
-      а большие научные сайты вроде <a href="https://www.onezoom.org/" target="_blank" rel="noopener">OneZoom</a>
-      показывают сразу миллионы видов и не переведены на русский.</p>
+      <h1>Клада</h1>
+      <p class="title-or">или</p>
+      <p class="title-slogan">Каждое живое — ветвь <span>одного дерева</span></p>
     </div>
-    <div>
-      <p><strong>Цель проекта</strong> - просто и без ошибок объяснить, что такое клады, на небольшом числе знакомых животных.</p>
-      <p>На сайте три части:</p>
-      <ol class="plain">
-        <li><a href="#clades">Объяснение</a> - что такое клада и чем новый подход отличается от старого.</li>
-        <li><a href="#tree">Дерево</a> - родство животных, которое можно разворачивать ветвь за ветвью.
-        Фильтр показывает, какие ветви подтверждены исследованиями последних лет.</li>
-        <li><a href="#ancestor">Сервис «Общий предок»</a> - выберите двух или трёх животных и узнайте, кто из них кому ближе.</li>
-      </ol>
+
+    <svg class="strokes strokes-right wide-only" viewBox="0 0 120 160" aria-hidden="true">
+      <path d="M20 30 Q55 28 95 34" />
+      <path d="M18 100 Q50 70 98 58" />
+      <path d="M40 140 Q62 110 92 92" />
+    </svg>
+  </section>
+
+  <!-- ========== 3. Три карточки «лесенкой» ========== -->
+  <section class="about container" id="about">
+    <article class="about-card">
+      <img src="photos/moss.jpg" alt="">
+      <div>
+        <h2>Что это за сайт?</h2>
+        <p>Путеводитель по новой, филогенетической системе живого: от бактерий до динозавров и нас с вами.</p>
+      </div>
+    </article>
+
+    <article class="about-card">
+      <img src="photos/iguana.jpg" alt="">
+      <div>
+        <h2>Зачем он нужен?</h2>
+        <p>Школьная классификация устарела. Здесь — то, как биологи группируют организмы сегодня, и почему.</p>
+      </div>
+    </article>
+
+    <article class="about-card">
+      <img src="photos/turtle-reef.jpg" alt="">
+      <div>
+        <h2>Зачем я это делаю?</h2>
+        <p>Потому что эволюция — самая красивая история на свете, и её хочется рассказать понятно.</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- ========== 4. Другие страницы ========== -->
+  <section class="pages container">
+    <div class="pages-head">
+      <h2 class="label label-grey">Другие страницы</h2>
+      <span class="badge"><span class="badge-dot"></span>В разработке</span>
     </div>
-  </div>
-</section>
 
-<section id="clades">
-  <h2>Что такое клада</h2>
-  <div class="cols">
-    <div>
-      <p>Все животные произошли от общих предков. Когда-то один вид разделился на два, каждый из них - ещё на два, и так много раз.
-      Если нарисовать эту историю, получится <strong>дерево</strong>: ствол - древние предки, концы веточек - современные виды.</p>
-      <p class="definition"><strong>Клада</strong> - это предок и <em>все</em> его потомки. Проще говоря, целая ветвь дерева.</p>
-      <p><strong>Правило ножниц.</strong> Мысленно отрежьте от дерева одну ветку в одном месте. Всё, что упало, - клада.
-      Если для того, чтобы получить группу, нужно резать в двух местах, - это не клада.</p>
-      <p>Посмотрите на схему. Крокодил и воробей вместе - клада (её называют «архозавры»): это одна ветка целиком.
-      А вот «пресмыкающиеся» в привычном смысле - ящерица и крокодил, но без воробья - не клада:
-      чтобы получить такую группу, из ветки пришлось бы вырезать птиц.</p>
-    </div>
-    <figure class="diagram">
-      <svg viewBox="0 0 420 300" role="img" aria-labelledby="dg1t dg1d">
-        <title id="dg1t">Схема: клада и группа, которая кладой не является</title>
-        <desc id="dg1d">Дерево из четырёх животных. Мышь отделяется первой, затем ящерица, а крокодил и воробей образуют общую ветвь - кладу архозавров. Ящерица, крокодил и воробей вместе - клада завропсид. Группа из ящерицы и крокодила без воробья обведена пунктиром: это не клада.</desc>
-        <rect class="dg-clade" x="284" y="18" width="126" height="178" rx="12" />
-        <rect class="dg-clade inner" x="294" y="26" width="106" height="84" rx="9" />
-        <rect class="dg-notclade" x="289" y="72" width="116" height="118" rx="9" />
-        <g class="dg-lines">
-          <path d="M20 150 H70" />
-          <path d="M70 150 V255 H284" />
-          <path d="M70 150 V95 H140" />
-          <path d="M140 95 V170 H284" />
-          <path d="M140 95 V68 H220" />
-          <path d="M220 68 V44 H284" />
-          <path d="M220 68 V92 H284" />
-        </g>
-        <g class="dg-nodes"><circle cx="70" cy="150" r="5"/><circle cx="140" cy="95" r="5"/><circle cx="220" cy="68" r="5"/></g>
-        <g class="dg-labels">
-          <text x="304" y="49">Воробей</text>
-          <text x="304" y="97">Крокодил</text>
-          <text x="304" y="175">Ящерица</text>
-          <text x="304" y="260">Мышь</text>
-        </g>
-        <text class="dg-time" x="20" y="290">давно → сейчас</text>
-      </svg>
-      <ul class="legend">
-        <li><i></i><span>Сплошные рамки - клады. Маленькая: крокодил и воробей («архозавры»). Большая: рептилии вместе с птицами («завропсиды»).</span></li>
-        <li><i class="bad"></i><span>Пунктир - не клада: ящерица и крокодил без воробья.</span></li>
-      </ul>
-    </figure>
-  </div>
+    <ul class="pills">
+      <li><a class="pill pill-ready" href="tree.html">Древо жизни →</a></li>
+      <li><span class="pill">Вымершие клады</span></li>
+      <li><span class="pill">Глоссарий</span></li>
+      <li><span class="pill">Источники</span></li>
+      <li><span class="pill">Об авторе</span></li>
+    </ul>
 
-  <h3>Старый и новый подход</h3>
-  <div class="table-wrap">
-  <table class="compare">
-    <thead><tr><th></th><th>Традиционная классификация (от Линнея, с XVIII века)</th><th>Кладистика (с 1950-х годов)</th></tr></thead>
-    <tbody>
-      <tr><th>Как объединяют в группы</th><td>По сходству строения</td><td>Только по общему происхождению</td></tr>
-      <tr><th>Как выглядит</th><td>Ступени-ранги: царство, тип, класс, отряд…</td><td>Дерево из вложенных друг в друга ветвей (клад). Ранги не обязательны</td></tr>
-      <tr><th>На что опирается</th><td>Внешнее и внутреннее строение</td><td>Строение, ископаемые, а с 1990-х годов - прежде всего сравнение ДНК</td></tr>
-      <tr><th>Пример</th><td>«Рыбы» - класс: живут в воде, дышат жабрами, есть плавники</td><td>«Рыбы» - не клада: двоякодышащие рыбы ближе к человеку, чем к окуню</td></tr>
-    </tbody>
-  </table>
-  </div>
-  <p>Кладистику предложил немецкий энтомолог Вилли Хенниг в 1950 году. Это не отмена старой классификации, а её уточнение:
-  многие привычные группы - млекопитающие, птицы, членистоногие, моллюски - оказались настоящими кладами и сохранились.
-  Изменились те группы, которые были собраны по внешнему сходству, а не по родству.</p>
+    <p class="pages-note">🌱 Серые страницы пока находятся в разработке и станут доступны немного позже.</p>
+  </section>
 
-  <h3>Как узнают родство по ДНК</h3>
-  <ol class="steps">
-    <li><strong>Читают ДНК</strong> разных видов и находят у них одни и те же гены.</li>
-    <li><strong>Сравнивают «буквы»</strong> этих генов. В ДНК со временем накапливаются случайные изменения - мутации, и они передаются потомкам.</li>
-    <li><strong>Ищут общие изменения.</strong> Если у двух видов есть одинаковые изменения, которых нет у остальных, скорее всего, они достались им от общего предка.</li>
-    <li><strong>Строят дерево.</strong> Компьютер перебирает варианты и выбирает дерево, которое лучше всего объясняет все найденные сходства и различия.</li>
-  </ol>
-  <p>Эта область науки называется <strong>молекулярная филогенетика</strong>. Её результаты сверяют со строением организмов и с ископаемыми.
-  Дерево - не истина в последней инстанции, а лучшее на сегодня объяснение: когда появляются новые данные, отдельные ветви уточняют.</p>
+  <!-- ========== 5. Три больших нумерованных блока ========== -->
+  <section class="blocks container">
 
-  <h3>Открытия, которые изменили учебники</h3>
-  <p>Нажмите «Проверить» - и сервис покажет это на дереве.</p>
-  <div class="cards" id="discoveries"></div>
-</section>
+    <!-- Блок 1: сетка фотографий -->
+    <article class="block" id="learn">
+      <div class="block-head">
+        <span class="block-number">1.</span>
+        <h2>Что можно узнать и изучить на этом сайте?</h2>
+      </div>
 
-<section id="tree">
-  <h2>Дерево родства животных</h2>
-  <p>Каждая строка - клада или вид. Клады вложены друг в друга: чем правее строка, тем ветвь мельче.
-  Нажмите на стрелку, чтобы развернуть ветвь, или на название, чтобы прочитать о кладе.</p>
+      <div class="learn-grid">
+        <figure class="learn-card">
+          <img src="photos/chameleon.jpg" alt="Хамелеон">
+          <figcaption>Рептилии — это клада?</figcaption>
+        </figure>
+        <figure class="learn-card">
+          <img src="photos/frog-eyes.jpg" alt="Лягушка">
+          <figcaption>Как амфибии вышли на сушу</figcaption>
+        </figure>
+        <figure class="learn-card">
+          <img src="photos/mushroom.jpg" alt="Гриб во мху">
+          <figcaption>Грибы ближе к нам, чем к растениям</figcaption>
+        </figure>
+        <figure class="learn-card">
+          <img src="photos/skull.jpg" alt="Череп динозавра">
+          <figcaption>Птицы — живые динозавры</figcaption>
+        </figure>
+      </div>
+    </article>
 
-  <div class="toolbar">
-    <label class="search">Найти в дереве
-      <input id="tree-search" type="search" list="all-names" placeholder="например, Птицы или Лев" autocomplete="off">
-    </label>
-    <div class="btn-row">
-      <button class="btn small" id="expand-all" type="button">Развернуть всё</button>
-      <button class="btn small" id="collapse-all" type="button">Свернуть</button>
-    </div>
-    <label class="check"><input type="checkbox" id="show-unnamed" checked> Показывать ветвления без названия</label>
-  </div>
-  <p class="simple-note" id="simple-note" hidden>Упрощённый вид: показаны только клады с названиями, поэтому порядок ветвления внутри них виден не полностью.</p>
+    <!-- Блок 2: текст и фото -->
+    <article class="block" id="clade">
+      <div class="block-head">
+        <span class="block-number">2.</span>
+        <h2>Что такое клада? Что, как, когда, почему?</h2>
+      </div>
 
-  <fieldset class="filter">
-    <legend>Какие клады подтверждены недавними исследованиями?</legend>
-    <div class="chips" id="year-chips" role="group" aria-label="Период"></div>
-    <label class="year-custom">или начиная с года
-      <input type="number" id="year-from" inputmode="numeric">
-    </label>
-    <label class="check"><input type="checkbox" id="only-list"> Показать только их, списком</label>
-    <p class="filter-status" id="filter-status" aria-live="polite"></p>
-    <details class="hint">
-      <summary>Что означает год у клады?</summary>
-      <p>Это год публикации самой свежей научной работы из базы Open Tree of Life, в дереве которой есть именно эта ветвь.
-      Иначе говоря - когда учёные в последний раз подтвердили её новыми данными.
-      Это не год, когда кладу открыли, и не год, когда ей дали название. Если года нет, это не значит, что клада сомнительна:
-      просто в базе нет исследования, которое проверяло бы именно её.</p>
-    </details>
-  </fieldset>
+      <div class="two-columns">
+        <p class="clade-text">
+          <b>Клада</b> — это группа, включающая общего предка и <i>всех</i> его потомков.
+          Как ветка дерева: отломишь её — и заберёшь все веточки разом.
+          Поэтому птицы оказываются внутри динозавров, а «рыбы» как отдельная группа просто исчезают.
+        </p>
+        <img class="clade-photo" src="photos/forest.jpg" alt="Туманный лес с папоротниками">
+      </div>
+    </article>
 
-  <div class="explorer">
-    <div class="tree-pane" id="tree-pane" aria-label="Дерево клад"></div>
-    <aside class="detail-pane" id="detail-pane" aria-live="polite"></aside>
-  </div>
-  <datalist id="all-names"></datalist>
-</section>
+    <!-- Блок 3: викторина и схема. Вопросы меняет программа js/quiz.js -->
+    <article class="block" id="quiz">
+      <div class="block-head">
+        <span class="block-number">3.</span>
+        <h2>Интерактив: проверь своё чутьё</h2>
+      </div>
 
-<section id="ancestor">
-  <h2>Сервис «Общий предок»</h2>
-  <p>Общий предок есть у <em>любых</em> двух животных - всё живое на Земле в родстве. Вопрос в том, насколько близком.
-  Сервис находит <strong>последнего общего предка</strong> - точку, где ветви двух видов разошлись, - и самую маленькую кладу, в которую входят оба.
-  Чем эта клада меньше, тем родство ближе.</p>
+      <div class="two-columns">
+        <div class="white-card">
+          <p class="quiz-count" id="quiz-count">Вопрос 1 / 3</p>
+          <h3 class="quiz-question" id="quiz-question">Кто ближе к птицам — крокодилы или ящерицы?</h3>
 
-  <form class="picker" id="picker" autocomplete="off">
-    <label>Первое животное
-      <input id="pick-a" list="species-names" placeholder="начните вводить название">
-    </label>
-    <label>Второе животное
-      <input id="pick-b" list="species-names" placeholder="начните вводить название">
-    </label>
-    <label><span>Третье животное <span class="muted">- по желанию</span></span>
-      <input id="pick-c" list="species-names" placeholder="чтобы сравнить, кто кому ближе">
-    </label>
-    <div class="btn-row">
-      <button class="btn primary" type="submit">Показать родство</button>
-      <button class="btn" type="button" id="pick-random">Случайная пара</button>
-    </div>
-    <datalist id="species-names"></datalist>
-  </form>
-  <p class="form-error" id="pick-error" role="alert"></p>
-  <div id="ancestor-result" aria-live="polite"></div>
-</section>
+          <div class="quiz-options">
+            <button class="quiz-option" type="button">Крокодилы</button>
+            <button class="quiz-option" type="button">Ящерицы</button>
+          </div>
 
-<section id="glossary">
-  <h2>Словарь</h2>
-  <dl class="glossary">
-    <div><dt>Клада</dt><dd>Предок и все его потомки; целая ветвь дерева жизни. Синоним - монофилетическая группа.</dd></div>
-    <div><dt>Последний общий предок</dt><dd>Самый поздний из предков, общий для двух (или нескольких) видов. На дереве это точка, где их ветви расходятся. Обычно это не какой-то известный вид, а древняя популяция, о которой мы судим по её потомкам.</dd></div>
-    <div><dt>Филогенетическое дерево</dt><dd>Схема родственных связей: показывает, в каком порядке группы отделялись друг от друга.</dd></div>
-    <div><dt>Кладистика</dt><dd>Способ классификации, при котором в группы объединяют только по общему происхождению. Каждая группа должна быть кладой.</dd></div>
-    <div><dt>Молекулярная филогенетика</dt><dd>Восстановление родства по сравнению молекул - прежде всего ДНК.</dd></div>
-    <div><dt>Сестринские группы</dt><dd>Две ветви, выходящие из одной точки ветвления. Они друг другу ближайшие родственники.</dd></div>
-    <div><dt>Парафилетическая группа</dt><dd>Группа, в которую входит предок, но не все его потомки. Пример - «рыбы»: от рыб произошли наземные позвоночные, но к рыбам их не относят. Это не клада.</dd></div>
-    <div><dt>Таксон</dt><dd>Любая группа организмов, у которой есть название: вид, род, отряд, клада.</dd></div>
-    <div><dt>Ранг</dt><dd>Ступень в традиционной классификации: царство, тип, класс, отряд, семейство, род, вид. Ранги удобны, но условны: «класс» у птиц и «класс» у насекомых не означают одинакового возраста или размера группы.</dd></div>
-  </dl>
-</section>
+          <div class="quiz-result" id="quiz-result" hidden>
+            <p id="quiz-message"></p>
+            <button class="quiz-next" id="quiz-next" type="button">Дальше →</button>
+          </div>
+        </div>
 
-<section id="sources">
-  <h2>Откуда данные и насколько им можно верить</h2>
-  <div class="cols">
-    <div>
-      <h3>Источники</h3>
-      <ul class="plain">
-        <li><strong>Строение дерева и научные работы</strong> - <a href="https://tree.opentreeoflife.org/" target="_blank" rel="noopener">Open Tree of Life</a>,
-        международный проект, который объединяет опубликованные исследования родства в одно дерево. <span id="src-version"></span></li>
-        <li><strong>Изображения</strong> получены через API проекта <a href="https://www.onezoom.org/" target="_blank" rel="noopener">OneZoom</a>;
-        у каждой картинки указаны автор и лицензия. Само дерево OneZoom тоже построено на данных Open Tree of Life,
-        поэтому с каждой клады есть ссылка «посмотреть на OneZoom».</li>
-        <li><strong>Русские названия и пояснения</strong> составлены для проекта и сверены с Викиданными.</li>
-      </ul>
-    </div>
-    <div>
-      <h3>Что упрощено - честно</h3>
-      <ul class="plain">
-        <li><strong>Показана малая часть животных.</strong> На Земле описано больше миллиона видов животных, здесь - <span id="src-leaves"></span>.
-        Поэтому точка ветвления на схеме - это общий предок <em>показанных</em> видов.</li>
-        <li><strong>Нет шкалы времени.</strong> Дерево показывает порядок ветвлений, но не то, сколько миллионов лет назад они произошли.</li>
-        <li><strong>Дерево - научная гипотеза.</strong> Большинство ветвей надёжны, но некоторые ещё обсуждаются; такие места отмечены примечанием «учёные спорят».</li>
-        <li><strong>Не у всех ветвей есть название.</strong> Учёные дают имена не каждой точке ветвления. Такие ветви подписаны «ветвь без названия».</li>
-        <li><strong>Некоторые клады не имеют русского названия.</strong> Тогда оставлено латинское с пояснением в скобках.</li>
-      </ul>
-    </div>
-  </div>
-</section>
+        <div class="white-card white-card-small">
+          <!-- Схема родства. У каждой ветви своё имя в data-branch: по нему программа её подсвечивает -->
+          <svg class="cladogram" viewBox="0 0 480 265" role="img" aria-label="Схема родства: лучепёрые рыбы, амфибии, млекопитающие, ящерицы, крокодилы и птицы">
+            <g class="branch" data-branch="trunk">
+              <path d="M243 13 L255 25" />
+              <path d="M255 25 L290 60" />
+              <path d="M290 60 L325 95" />
+              <path d="M325 95 L360 130" />
+              <path d="M360 130 L395 165" />
+            </g>
+            <g class="branch" data-branch="fish">
+              <path d="M255 25 L80 200" />
+              <circle cx="80" cy="200" r="7" />
+              <text x="80" y="230">Лучепёрые</text>
+              <text x="80" y="254">рыбы</text>
+            </g>
+            <g class="branch" data-branch="amphibian">
+              <path d="M290 60 L150 200" />
+              <circle cx="150" cy="200" r="7" />
+              <text x="150" y="254">Амфибии</text>
+            </g>
+            <g class="branch" data-branch="mammal">
+              <path d="M325 95 L220 200" />
+              <circle cx="220" cy="200" r="7" />
+              <text x="220" y="230">Млекопитающие</text>
+            </g>
+            <g class="branch" data-branch="lizard">
+              <path d="M360 130 L290 200" />
+              <circle cx="290" cy="200" r="7" />
+              <text x="290" y="254">Ящерицы</text>
+            </g>
+            <g class="branch" data-branch="crocodile">
+              <path d="M395 165 L360 200" />
+              <circle cx="360" cy="200" r="7" />
+              <text x="360" y="230">Крокодилы</text>
+            </g>
+            <g class="branch" data-branch="bird">
+              <path d="M395 165 L430 200" />
+              <circle cx="430" cy="200" r="7" />
+              <text x="430" y="254">Птицы</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- ========== 6. Источники ========== -->
+  <section class="sources container" id="sources">
+    <h2 class="label">Источники</h2>
+
+    <ul class="sources-list">
+      <li>
+        <span>OneZoom</span>
+        <a href="https://www.onezoom.org/" target="_blank" rel="noopener">onezoom.org ↗</a>
+      </li>
+      <li>
+        <span>Open Tree of Life</span>
+        <a href="https://tree.opentreeoflife.org/" target="_blank" rel="noopener">tree.opentreeoflife.org ↗</a>
+      </li>
+      <li>
+        <span>Tree of Life Web Project</span>
+        <a href="https://tolweb.org/" target="_blank" rel="noopener">tolweb.org ↗</a>
+      </li>
+      <li>
+        <span>TimeTree</span>
+        <a href="https://timetree.org/" target="_blank" rel="noopener">timetree.org ↗</a>
+      </li>
+      <li>
+        <span>Catalogue of Life</span>
+        <a href="https://www.catalogueoflife.org/" target="_blank" rel="noopener">catalogueoflife.org ↗</a>
+      </li>
+    </ul>
+  </section>
 
 </main>
 
+<!-- ========== 7. Подвал ========== -->
 <footer class="footer">
-  <p>Учебный проект по биологии.<span id="built"></span></p>
+  🌿 Клада · фото: Pexels · сделано с любовью к эволюции
 </footer>
 
-<script src="data/tree-data.js"></script>
-<script src="js/app.js"></script>
+<script src="js/quiz.js"></script>
 </body>
 </html>

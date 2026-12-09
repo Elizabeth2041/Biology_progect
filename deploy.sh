@@ -4,12 +4,12 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-KEY="${DEPLOY_KEY:-$HOME/Восстановлено/.ssh/id_ed25519}"
-HOST="deploy@dnevnik.club"
+# Адрес, пользователь и ключ берутся из ~/.ssh/config (Host dnevnik-club).
+HOST="${DEPLOY_HOST:-dnevnik-club}"
 DEST=/var/lib/docker/volumes/gia_django_media/_data/dano
-FILES=(index.html css js data img)
+FILES=(index.html tree.html css js data img photos)
 
-tar czf - "${FILES[@]}" | ssh -i "$KEY" -o IdentitiesOnly=yes "$HOST" "set -e
+tar czf - "${FILES[@]}" | ssh "$HOST" "set -e
 T=\$(mktemp -d); tar xzf - -C \$T
 sudo find $DEST -mindepth 1 -delete
 sudo cp -r \$T/. $DEST/ && rm -rf \$T
