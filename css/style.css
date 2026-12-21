@@ -79,7 +79,56 @@ section.hero { border-top: 0; padding-top: 56px; }
 .stats { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 1.4em 0; }
 .stats li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 16px; }
 .stats b { font-size: 1.35rem; color: var(--accent); font-variant-numeric: tabular-nums; }
-.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+/* Главная кнопка Древа жизни */
+.tree-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  padding: 16px 30px;
+  min-height: 58px;
+
+  border-radius: 14px;
+  font-size: 1.12rem;
+  font-weight: 700;
+
+  box-shadow: 0 5px 16px rgba(31, 111, 84, 0.2);
+
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.tree-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(31, 111, 84, 0.28);
+}
+
+.tree-cta span {
+  font-size: 1.25em;
+}
+
+@media (max-width: 600px) {
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
 
 /* ---------- кнопки ---------- */
 .btn {
