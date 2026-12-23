@@ -20,8 +20,8 @@
   --green-800: #2c4728;     /* обычный текст */
   --green-900: #1f321c;     /* заголовки */
 
-  --font-text: "Manrope", system-ui, sans-serif;
-  --font-title: "Unbounded", "Manrope", sans-serif;
+  --font-text: "PT Sans", system-ui, sans-serif;
+  --font-title: "Old Standard TT", Georgia, serif;   /* шрифт старых научных книг */
 }
 
 
@@ -40,8 +40,8 @@ body {
   background: var(--green-50);
   color: var(--green-900);
   font-family: var(--font-text);
-  font-size: 16px;
-  line-height: 1.6;
+  font-size: 18px;
+  line-height: 1.5;
 }
 
 h1, h2, h3, p, ul, figure {
@@ -50,8 +50,8 @@ h1, h2, h3, p, ul, figure {
 
 h1, h2, h3 {
   font-family: var(--font-title);
-  font-weight: 600;
-  line-height: 1.3;
+  font-weight: 700;
+  line-height: 1.2;
 }
 
 img {
@@ -91,6 +91,8 @@ img {
   display: flex;
   justify-content: space-between;   /* логотип слева, ссылки справа */
   align-items: center;
+  flex-wrap: wrap;          /* на очень узком телефоне ссылки уйдут под логотип */
+  gap: 8px 16px;
   max-width: 1152px;
   margin: 0 auto;
   padding: 24px;
@@ -98,21 +100,22 @@ img {
 
 .logo {
   font-family: var(--font-title);
-  font-size: 18px;
-  font-weight: 600;
+  font-size: 24px;
+  font-weight: 700;
   color: white;
   text-decoration: none;
 }
 
 .menu-links {
-  display: none;                /* на телефоне ссылки меню скрыты */
-  gap: 32px;
+  display: grid;                /* на телефоне ссылки стоят в два столбца */
+  grid-template-columns: auto auto;
+  column-gap: 16px;
 }
 
 .menu-links a {
+  padding: 8px 0;               /* чтобы по ссылке было легко попасть пальцем */
   color: white;
-  font-size: 14px;
-  font-weight: 500;
+  font-size: 16px;
   text-decoration: none;
 }
 
@@ -134,9 +137,8 @@ img {
   width: 96px;
   height: 96px;
   object-fit: cover;            /* фото обрезается под квадрат, а не сплющивается */
-  border: 4px solid var(--green-50);
-  border-radius: 24px;
-  box-shadow: 0 20px 25px rgba(31, 50, 28, 0.15);
+  border: 4px solid white;
+  box-shadow: 0 1px 4px rgba(31, 50, 28, 0.3);
 }
 
 .thumbs img:nth-child(even) {
@@ -156,45 +158,61 @@ img {
 }
 
 .title h1 {
-  font-size: 48px;
+  font-size: 72px;
   font-weight: 700;
   line-height: 1;
-  letter-spacing: -0.025em;
 }
 
 .title-or {
   margin-top: 16px;
-  color: var(--green-600);
-  font-size: 14px;
-  text-transform: uppercase;    /* все буквы заглавные */
-  letter-spacing: 0.3em;        /* буквы стоят вразрядку */
+  font-family: var(--font-title);
+  font-size: 24px;
+  font-style: italic;
+  line-height: 1;
 }
 
 .title-slogan {
   margin-top: 12px;
   color: var(--green-800);
   font-family: var(--font-title);
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+
+/* ---------- Главная кнопка «Древо жизни» ---------- */
+
+.tree-link {
+  padding: 0 24px 40px;
+  text-align: center;
+}
+
+.tree-button {
+  display: inline-block;
+  padding: 20px 24px;
+  background: var(--green-600);
+  border-radius: 4px;
+  color: white;
+  font-family: var(--font-title);
   font-size: 20px;
-  font-weight: 500;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
 }
 
-.title-slogan span {
-  color: var(--green-600);
+.tree-button:hover {
+  background: var(--green-800);
 }
 
-/* Нарисованные штрихи по бокам от названия */
-.strokes {
-  width: 112px;
-  height: 144px;
-  flex-shrink: 0;               /* не сжимать, даже если мало места */
-  fill: none;
-  stroke: var(--green-400);
-  stroke-width: 4;
-  stroke-linecap: round;
+.tree-button:focus-visible {
+  outline: 3px solid var(--green-800);   /* рамка при переходе клавишей Tab */
+  outline-offset: 4px;
 }
 
-.strokes-right {
-  transform: scaleX(-1);        /* зеркальное отражение левого рисунка */
+.tree-note {
+  margin-top: 16px;
+  color: var(--green-800);
 }
 
 
@@ -204,12 +222,7 @@ img {
   display: flex;
   align-items: center;
   gap: 24px;
-  margin-bottom: 24px;
-  padding: 24px;
-  background: rgba(255, 255, 255, 0.8);
-  border: 1px solid var(--green-200);
-  border-radius: 24px;
-  box-shadow: 0 1px 2px rgba(31, 50, 28, 0.05);
+  margin-bottom: 40px;
 }
 
 /* Лесенка: вторая карточка сдвинута вправо, третья - ещё дальше */
@@ -226,11 +239,10 @@ img {
   height: 80px;
   flex-shrink: 0;
   object-fit: cover;
-  border-radius: 50%;           /* круглое фото */
 }
 
 .about-card h2 {
-  font-size: 20px;
+  font-size: 24px;
 }
 
 .about-card p {
@@ -239,94 +251,36 @@ img {
 }
 
 
-/* ---------- 4. Другие страницы ---------- */
+/* ---------- 4. Ссылки на разделы страницы с деревом ---------- */
 
-/* Маленький заголовок раздела: заглавными буквами вразрядку */
-.label {
+.pages h2,
+.sources h2 {
+  font-size: 28px;
+}
+
+.pages-list {
+  margin-top: 16px;
+  padding-left: 20px;
+}
+
+.pages-list li {
+  margin-bottom: 6px;
+}
+
+.pages-list a {
   color: var(--green-600);
-  font-family: var(--font-text);
-  font-size: 14px;
-  font-weight: 400;
-  text-transform: uppercase;
-  letter-spacing: 0.25em;
 }
 
-.label-grey {
-  color: #a8a29e;
-}
-
-.pages-head {
-  display: flex;
-  flex-wrap: wrap;              /* если не помещается в строку - перенос */
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 16px;
-}
-
-.badge {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 4px 14px;
-  background: var(--green-100);
-  border: 1px solid var(--green-200);
-  border-radius: 999px;         /* очень большой радиус делает «таблетку» */
-  color: var(--green-600);
-  font-size: 14px;
-  font-weight: 500;
-}
-
-.badge-dot {
-  width: 6px;
-  height: 6px;
-  background: var(--green-400);
-  border-radius: 50%;
-}
-
-.pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  padding: 0;
-  list-style: none;             /* без точек списка */
-}
-
-.pill {
-  display: block;
-  padding: 10px 20px;
-  background: #ecedea;
-  border-radius: 999px;
-  color: #a8a29e;
-  font-size: 14px;
-  font-weight: 500;
-}
-
-/* Страница, которая уже готова: зелёная и нажимается */
-.pill-ready {
-  background: var(--green-200);
+.pages-list a:hover {
   color: var(--green-900);
-  text-decoration: none;
-}
-
-.pill-ready:hover {
-  background: var(--green-300);
-}
-
-.pages-note {
-  margin-top: 20px;
-  color: #a8a29e;
-  font-size: 14px;
 }
 
 
 /* ---------- 5. Нумерованные блоки ---------- */
 
 .block {
-  margin-bottom: 32px;
-  padding: 24px;
-  background: rgba(230, 242, 225, 0.7);
-  border: 1px solid var(--green-200);
-  border-radius: 32px;
+  padding: 40px 0;
+  border-top: 1px solid var(--green-300);   /* блоки разделены тонкой линией */
 }
 
 .block-head {
@@ -337,7 +291,7 @@ img {
 }
 
 .block-number {
-  color: var(--green-400);
+  color: var(--green-600);
   font-family: var(--font-title);
   font-size: 36px;
   font-weight: 700;
@@ -345,7 +299,7 @@ img {
 }
 
 .block-head h2 {
-  font-size: 24px;
+  font-size: 28px;
 }
 
 /* Блок 1: сетка фотографий, на телефоне две колонки */
@@ -356,10 +310,7 @@ img {
 }
 
 .learn-card {
-  overflow: hidden;             /* углы фото обрезаются по скруглению карточки */
-  background: white;
-  border-radius: 16px;
-  box-shadow: 0 1px 2px rgba(31, 50, 28, 0.05);
+  line-height: 1.35;
 }
 
 .learn-card img {
@@ -369,10 +320,9 @@ img {
 }
 
 .learn-card figcaption {
-  padding: 12px;
+  padding-top: 8px;
   color: var(--green-800);
-  font-size: 14px;
-  font-weight: 500;
+  font-size: 16px;
 }
 
 /* Блоки 2 и 3: две части, на телефоне они стоят друг под другом */
@@ -391,15 +341,13 @@ img {
   width: 100%;
   height: 256px;
   object-fit: cover;
-  border-radius: 16px;
 }
 
 /* Белая карточка внутри блока: для викторины и для схемы */
 .white-card {
   padding: 24px;
   background: white;
-  border-radius: 16px;
-  box-shadow: 0 1px 2px rgba(31, 50, 28, 0.05);
+  border: 1px solid var(--green-200);
 }
 
 .white-card-small {
@@ -409,14 +357,12 @@ img {
 /* Викторина */
 .quiz-count {
   color: var(--green-600);
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
+  font-size: 16px;
 }
 
 .quiz-question {
   margin-top: 8px;
-  font-size: 18px;
+  font-size: 22px;
 }
 
 .quiz-options {
@@ -429,12 +375,11 @@ img {
 .quiz-option {
   padding: 10px 20px;
   background: var(--green-100);
-  border: none;
-  border-radius: 999px;
+  border: 1px solid var(--green-300);
+  border-radius: 4px;
   color: var(--green-800);
   font-family: var(--font-text);
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 16px;
   cursor: pointer;              /* над кнопкой курсор превращается в «руку» */
 }
 
@@ -465,7 +410,7 @@ img {
 .quiz-result {
   margin-top: 20px;
   color: var(--green-800);
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .quiz-next {
@@ -475,8 +420,8 @@ img {
   border: none;
   color: var(--green-600);
   font-family: var(--font-text);
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 16px;
+  text-decoration: underline;
   cursor: pointer;
 }
 
@@ -520,7 +465,7 @@ img {
 /* ---------- 6. Источники ---------- */
 
 .sources-list {
-  margin-top: 32px;
+  margin-top: 16px;
   padding: 0;
   list-style: none;
   border-bottom: 1px solid var(--green-200);
@@ -532,16 +477,13 @@ img {
   justify-content: space-between;   /* название слева, ссылка справа */
   align-items: baseline;
   gap: 4px 16px;
-  padding: 16px 0;
+  padding: 10px 0;
   border-top: 1px solid var(--green-200);
-  font-weight: 500;
 }
 
 .sources-list a {
-  color: var(--green-500);
-  font-size: 14px;
-  font-weight: 400;
-  text-decoration: none;
+  color: var(--green-600);
+  font-size: 16px;
 }
 
 .sources-list a:hover {
@@ -556,7 +498,7 @@ img {
   padding: 40px 24px;
   background: rgba(207, 230, 198, 0.6);
   color: var(--green-800);
-  font-size: 14px;
+  font-size: 16px;
   text-align: center;
 }
 
@@ -571,7 +513,8 @@ img {
   }
 
   .menu-links {
-    display: flex;
+    display: flex;                            /* все ссылки в одну строку */
+    gap: 32px;
   }
 
   .thumbs {
@@ -579,16 +522,21 @@ img {
   }
 
   .thumbs img {
-    width: 144px;
-    height: 144px;
+    width: 128px;
+    height: 128px;
   }
 
   .title h1 {
-    font-size: 72px;
+    font-size: 112px;
   }
 
   .title-slogan {
-    font-size: 30px;
+    font-size: 38px;
+  }
+
+  .tree-button {
+    padding: 22px 44px;
+    font-size: 28px;
   }
 
   .about-card {
@@ -601,15 +549,11 @@ img {
   }
 
   .about-card h2 {
-    font-size: 24px;
-  }
-
-  .block {
-    padding: 40px;
+    font-size: 28px;
   }
 
   .block-head h2 {
-    font-size: 30px;
+    font-size: 36px;
   }
 
   .learn-grid {

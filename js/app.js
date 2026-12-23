@@ -235,7 +235,7 @@
     treePane.scrollTop = scroll;
   }
 
-  /** Строка «где мы находимся», когда показана не всё дерево, а одна ветвь. */
+  /** Строка «где находится ветвь», когда показана не всё дерево, а одна ветвь. */
   function focusBar() {
     var path = pathToRoot(state.focus.par).filter(function (n) { return n.named; }).reverse();
     var crumbs = el('ol', { class: 'crumbs' });
@@ -247,7 +247,7 @@
     return el('div', { class: 'focus-bar' }, [
       el('span', { class: 'hint-text', text: 'Показана одна ветвь. Она находится здесь:' }),
       crumbs,
-      el('button', { class: 'btn small', type: 'button', text: '← Всё дерево', onclick: function () { setFocus(ROOT); } })
+      el('button', { class: 'btn small', type: 'button', text: 'Показать всё дерево', onclick: function () { setFocus(ROOT); } })
     ]);
   }
   function setFocus(n) {
@@ -357,7 +357,7 @@
       var sisters = [];
       n.par.kids.forEach(function (k) { if (k !== n) sisters = sisters.concat(k.leaves); });
       if (sisters.length) {
-        kids.push(el('h4', { text: 'Ближайшие родственники в нашем дереве' }),
+        kids.push(el('h4', { text: 'Ближайшие родственники на этом дереве' }),
           el('div', { class: 'chips wrap' }, sisters.slice(0, 8).map(nodeButton)));
         if (sisters.length > 8) kids.push(el('p', { class: 'hint-text', text: 'и ещё ' + (sisters.length - 8) + ' ' + plural(sisters.length - 8, F_SPECIES) }));
       }
@@ -370,23 +370,23 @@
       if (n.named) kids.push(el('p', { class: 'latin', text: n.lat }));
       if (n.desc) kids.push(el('p', { text: n.desc }));
       if (n.naming === 'within') {
-        kids.push(el('p', { class: 'remark', text: 'В нашем дереве показана только часть этой клады. Поэтому точка ветвления на схеме - общий предок показанных видов; он принадлежал к этой кладе.' }));
+        kids.push(el('p', { class: 'remark', text: 'На дереве показана только часть этой клады. Точка ветвления на схеме означает общего предка показанных видов, и он тоже принадлежал к этой кладе.' }));
       } else if (!n.named) {
         var up = namedClade(n);
-        kids.push(el('p', { class: 'remark' }, ['У этой точки ветвления нет собственного названия: учёные дают имена не каждой ветви. Она находится внутри клады ', nodeButton(up), '.']));
+        kids.push(el('p', { class: 'remark' }, ['У этой точки ветвления нет собственного названия. Она находится внутри клады  ', nodeButton(up), '.']));
       }
       if (n.note) kids.push(el('p', { class: 'debate' }, [el('b', { text: 'Учёные ещё спорят. ' }), n.note]));
 
       kids.push(el('h4', { text: 'Из каких ветвей состоит' }), el('div', { class: 'chips wrap' }, n.kids.map(nodeButton)));
       if (n !== state.focus) kids.push(el('p', {}, [el('button', { class: 'btn small', type: 'button', text: 'Показать только эту ветвь', onclick: function () { setFocus(n); } })]));
-      kids.push(el('p', { class: 'hint-text', text: 'В нашем дереве к этой кладе относится ' + n.leaves.length + ' ' + plural(n.leaves.length, F_SPECIES) + '.' }));
+      kids.push(el('p', { class: 'hint-text', text: 'На этом дереве к кладе относится ' + n.leaves.length + ' ' + plural(n.leaves.length, F_SPECIES) + '.' }));
 
       kids.push(el('h4', { text: 'Какие исследования её подтверждают' }));
       if (n.studies.length) {
-        kids.push(el('p', { class: 'hint-text', text: 'Научные работы из базы Open Tree of Life, в дереве которых есть именно эта ветвь. Самая свежая - ' + n.year + ' года.' }),
+        kids.push(el('p', { class: 'hint-text', text: 'Научные работы из базы Open Tree of Life, в дереве которых есть именно эта ветвь. Самая свежая вышла в ' + n.year + ' году.' }),
           el('ul', { class: 'studies' }, n.studies.map(studyItem)));
       } else {
-        kids.push(el('p', { class: 'hint-text', text: 'В базе Open Tree of Life нет исследования, которое проверяло бы именно эту ветвь; она внесена по общепринятой классификации. Это не значит, что клада сомнительна.' }));
+        kids.push(el('p', { class: 'hint-text', text: 'В базе Open Tree of Life нет исследования, которое проверяло бы именно эту ветвь. Она внесена по общепринятой классификации.' }));
       }
       if (n.indirect.length) {
         kids.push(el('details', { class: 'hint' }, [
@@ -412,7 +412,7 @@
     });
     var status = $('filter-status');
     if (year == null) {
-      status.textContent = 'Показаны все клады. Самая свежая работа в базе - ' + MAX_YEAR + ' года, самая ранняя - ' + MIN_YEAR + ' года.';
+      status.textContent = 'Показаны все клады. Работы в базе вышли с ' + MIN_YEAR + ' по ' + MAX_YEAR + ' год.';
     } else {
       var count = CLADES.filter(matches).length;
       status.textContent = 'Начиная с ' + year + ' года подтверждено: ' + count + ' ' + plural(count, F_CLADES) + ' из ' + CLADES.length +
@@ -429,7 +429,7 @@
   });
   $('year-from').min = MIN_YEAR;
   $('year-from').max = MAX_YEAR;
-  $('year-from').placeholder = String(MIN_YEAR) + '–' + String(MAX_YEAR);
+  $('year-from').placeholder = String(MIN_YEAR);
   $('year-from').addEventListener('input', function () {
     var v = parseInt(this.value, 10);
     if (!this.value) setYearFrom(null);
@@ -458,23 +458,23 @@
 
   /* ============================================================ ОБЩИЙ ПРЕДОК */
   var DISCOVERIES = [
-    { title: 'Киты - родня бегемотов',
-      text: 'Киты и дельфины - ветвь парнокопытных, а их ближайшие родственники на суше - бегемоты. С акулой дельфина роднит только форма тела.',
+    { title: 'Киты и бегемоты',
+      text: 'Киты и дельфины относятся к ветви парнокопытных, и ближе всех на суше к ним бегемоты. На акулу дельфин похож только формой тела.',
       pick: ['Tursiops truncatus', 'Hippopotamus amphibius', 'Carcharodon carcharias'] },
-    { title: 'Птицы - это рептилии',
-      text: 'Крокодил в родстве с воробьём ближе, чем с ящерицей. Поэтому «пресмыкающиеся без птиц» - не клада.',
+    { title: 'Птицы и крокодилы',
+      text: 'Крокодил в родстве с воробьём ближе, чем с ящерицей. Поэтому пресмыкающиеся без птиц кладу не образуют.',
       pick: ['Crocodylus niloticus', 'Passer domesticus', 'Lacerta agilis'] },
-    { title: '«Рыбы» - не клада',
-      text: 'Латимерия ближе к человеку, чем к окуню: наземные позвоночные произошли от лопастепёрых рыб.',
+    { title: 'Латимерия и человек',
+      text: 'Латимерия ближе к человеку, чем к окуню: наземные позвоночные произошли от лопастепёрых рыб. Поэтому рыбы кладу не образуют.',
       pick: ['Latimeria chalumnae', 'Homo sapiens', 'Perca fluviatilis'] },
-    { title: 'Насекомые - ветвь ракообразных',
+    { title: 'Насекомые и ракообразные',
       text: 'По данным ДНК насекомые произошли от ракообразных. Дафния ближе к пчеле, чем к речному раку.',
       pick: ['Daphnia pulex', 'Apis mellifera', 'Astacus astacus'] },
     { title: 'Слон и ламантин',
-      text: 'Слон ближе к морскому ламантину, чем к носорогу. Их кладу - афротерий - открыли только благодаря ДНК.',
+      text: 'Слон ближе к морскому ламантину, чем к носорогу. Их общую кладу, афротериев, открыли благодаря сравнению ДНК.',
       pick: ['Loxodonta africana', 'Trichechus manatus', 'Rhinoceros unicornis'] },
-    { title: 'Сокол - не ястреб',
-      text: 'Соколы похожи на орлов и ястребов, но по ДНК они ближе к попугаям и воробьиным. Сходство - результат похожего образа жизни.',
+    { title: 'Сокол и ястреб',
+      text: 'Соколы похожи на орлов и ястребов, но по ДНК они ближе к попугаям и воробьиным. Похожими их сделал образ жизни.',
       pick: ['Falco peregrinus', 'Psittacus erithacus', 'Aquila chrysaetos'] }
   ];
   var inputs = [$('pick-a'), $('pick-b'), $('pick-c')];
@@ -505,7 +505,7 @@
       }
       var n = findByName(text);
       if (!n || !n.isLeaf) {
-        err.textContent = '«' + text + '» нет в нашем дереве. Начните вводить название и выберите вариант из подсказки.';
+        err.textContent = '«' + text + '» нет на этом дереве. Начните вводить название и выберите вариант из подсказки.';
         inputs[i].focus();
         return;
       }
@@ -534,7 +534,7 @@
   function describePoint(node, kids) {
     // «…в кладе X» либо «…в ветви без названия внутри клады X»
     var named = namedClade(node);
-    kids.push(node.named ? 'Самая маленькая клада с названием, в которую они входят, - ' : 'У точки, где их ветви расходятся, нет собственного названия. Самая маленькая клада с названием, в которую они входят, - ');
+    kids.push(node.named ? 'Самая маленькая клада с названием, в которую они входят: ' : 'У точки, где их ветви расходятся, нет собственного названия. Самая маленькая клада с названием, в которую они входят: ');
     kids.push(el('strong', {}, [cladeLink(named, true)]));
     if (named.lat && named.lat !== shortName(named)) kids.push(', по-латыни ', el('i', { text: named.lat }));
     kids.push('.');
@@ -561,13 +561,13 @@
       var close = pairs[0];
       kids.push(el('h3', { text: names.join(', ').replace(/, ([^,]*)$/, ' и $1') }));
       if (close.m === top) {
-        kids.push(el('p', { class: 'answer', text: 'В нашем дереве эти три ветви расходятся из одной точки: порядок их разделения здесь не показан.' }));
+        kids.push(el('p', { class: 'answer', text: 'На этом дереве эти три ветви расходятся из одной точки: порядок их разделения здесь не показан.' }));
         plan = { node: top, kids: sel.map(function (n) { return { leaf: n }; }) };
       } else {
-        var p1 = [el('strong', { text: close.a.ru + ' и ' + lowerFirst(close.b.ru) }), ' - самые близкие родственники в этой тройке. '];
+        var p1 = [el('strong', { text: close.a.ru + ' и ' + lowerFirst(close.b.ru) }), ' в этой тройке ближе всего друг к другу. '];
         describePoint(close.m, p1);
         kids.push(el('p', { class: 'answer' }, p1));
-        var p2 = [el('strong', { text: close.other.ru }), ' - более дальний родственник для обоих: эта ветвь отделилась раньше. Самая маленькая клада с названием, в которую входят все три животных, - ',
+        var p2 = [el('strong', { text: close.other.ru }), ' приходится обоим более дальней роднёй: эта ветвь отделилась раньше. Самая маленькая клада с названием, в которую входят все три животных: ',
           el('strong', {}, [cladeLink(namedClade(top), true)]), '.'];
         kids.push(el('p', {}, p2));
         plan = { node: top, kids: [{ node: close.m, kids: [{ leaf: close.a }, { leaf: close.b }] }, { leaf: close.other }] };
@@ -576,13 +576,13 @@
 
     var shared = pathToRoot(top).filter(function (n) { return n.named; }).reverse();
     kids.push(el('p', {}, ['Чем меньше общая клада, тем позже жил последний общий предок и тем ближе родство. ',
-      'Всего у этих животных ' + shared.length + ' ' + plural(shared.length, ['общая клада', 'общие клады', 'общих клад']) + ' с названием - от самой широкой к самой узкой:']));
+      'Всего у этих животных ' + shared.length + ' ' + plural(shared.length, ['общая клада', 'общие клады', 'общих клад']) + ' с названием. От самой широкой к самой узкой:']));
     var crumbs = el('ol', { class: 'crumbs' });
     shared.forEach(function (n) { crumbs.appendChild(el('li', {}, [cladeLink(n)])); });
     kids.push(crumbs);
 
     kids.push(el('div', { class: 'diagram-scroll' }, [drawDiagram(plan, sel.length)]));
-    kids.push(el('p', { class: 'hint-text', text: 'Как читать схему: время идёт снизу вверх. Внизу - древние общие предки, вверху - современные животные. Цветной кружок - точка, где ветви разошлись. Подписи на ветвях - клады; нажмите на любую, чтобы открыть её в дереве.' }));
+    kids.push(el('p', { class: 'hint-text', text: 'Время на схеме идёт снизу вверх: внизу древние общие предки, вверху современные животные. Цветным кружком отмечено место, где ветви разошлись. На ветвях подписаны клады, на любую можно нажать и открыть её в дереве.' }));
     if (top.note) kids.push(el('p', { class: 'debate' }, [el('b', { text: 'Учёные ещё спорят. ' }), top.note]));
     kids.forEach(function (k) { box.appendChild(k); });
   }

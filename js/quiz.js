@@ -8,7 +8,7 @@
 //   branches - какие ветви схемы подсветить (имена из data-branch в index.html).
 const questions = [
   {
-    text: "Кто ближе к птицам — крокодилы или ящерицы?",
+    text: "Кто ближе к птицам: крокодилы или ящерицы?",
     options: ["Крокодилы", "Ящерицы"],
     answer: 0,
     explain: "У крокодилов и птиц общий предок жил позже, чем общий предок птиц и ящериц.",
@@ -18,14 +18,14 @@ const questions = [
     text: "Являются ли «рыбы» кладой?",
     options: ["Да", "Нет"],
     answer: 1,
-    explain: "Ветвь, в которую попадают все рыбы, включает и амфибий, и птиц, и нас с вами.",
+    explain: "В ветвь, где есть все рыбы, попадают ещё амфибии, птицы и люди.",
     branches: ["trunk", "fish", "amphibian", "mammal", "lizard", "crocodile", "bird"],
   },
   {
     text: "Грибы ближе к животным или к растениям?",
     options: ["К животным", "К растениям"],
     answer: 0,
-    explain: "Грибы и животные — соседние ветви дерева жизни. Растения отделились раньше.",
+    explain: "На дереве жизни ветви грибов и животных соседние, а растения отделились раньше.",
     branches: [],
   },
 ];
@@ -56,7 +56,7 @@ function highlight(names) {
 function showQuestion() {
   const question = questions[current];
 
-  countBox.textContent = "Вопрос " + (current + 1) + " / " + questions.length;
+  countBox.textContent = "Вопрос " + (current + 1) + " из " + questions.length;
   questionBox.textContent = question.text;
 
   for (let i = 0; i < optionButtons.length; i = i + 1) {
@@ -85,9 +85,9 @@ function checkAnswer(picked) {
   }
 
   if (picked === question.answer) {
-    messageBox.textContent = "Верно! 🌱 " + question.explain;
+    messageBox.textContent = "Верно. " + question.explain;
   } else {
-    messageBox.textContent = "Не совсем — эволюция любит удивлять. " + question.explain;
+    messageBox.textContent = "Нет. " + question.explain;
   }
 
   resultBox.hidden = false;

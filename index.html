@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Клада — новая классификация живого</title>
-  <meta name="description" content="Что такое клады и как современная биология классифицирует живое по родству.">
+  <title>Клада. Школьный проект о родстве живых существ</title>
+  <meta name="description" content="Школьный проект по биологии: что такое клады и как биологи определяют родство живых существ.">
 
-  <!-- Шрифты: Unbounded для заголовков, Manrope для текста -->
+  <!-- Шрифты: Old Standard для заголовков, PT Sans для текста -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap">
 
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -18,11 +18,11 @@
 <!-- ========== 1. Шапка: большое фото, логотип и меню ========== -->
 <header class="hero">
   <nav class="menu">
-    <a class="logo" href="index.html">🌿 Клада</a>
+    <a class="logo" href="index.html">Клада</a>
     <div class="menu-links">
       <a href="#about">О сайте</a>
       <a href="#clade">Что такое клада</a>
-      <a href="#quiz">Интерактив</a>
+      <a href="#quiz">Викторина</a>
       <a href="tree.html">Древо жизни</a>
     </div>
   </nav>
@@ -41,23 +41,17 @@
 
   <!-- ========== 2. Название сайта ========== -->
   <section class="title">
-    <svg class="strokes wide-only" viewBox="0 0 120 160" aria-hidden="true">
-      <path d="M20 30 Q55 28 95 34" />
-      <path d="M18 100 Q50 70 98 58" />
-      <path d="M40 140 Q62 110 92 92" />
-    </svg>
-
     <div>
       <h1>Клада</h1>
       <p class="title-or">или</p>
-      <p class="title-slogan">Каждое живое — ветвь <span>одного дерева</span></p>
+      <p class="title-slogan">Все мы ветви одного дерева</p>
     </div>
+  </section>
 
-    <svg class="strokes strokes-right wide-only" viewBox="0 0 120 160" aria-hidden="true">
-      <path d="M20 30 Q55 28 95 34" />
-      <path d="M18 100 Q50 70 98 58" />
-      <path d="M40 140 Q62 110 92 92" />
-    </svg>
+  <!-- Главная кнопка: ведёт на страницу с деревом, где собрана основная информация -->
+  <section class="tree-link">
+    <a class="tree-button" href="tree.html" aria-describedby="tree-note">Открыть Древо жизни</a>
+    <p class="tree-note" id="tree-note">Дерево родства животных, поиск общего предка и словарь</p>
   </section>
 
   <!-- ========== 3. Три карточки «лесенкой» ========== -->
@@ -66,7 +60,7 @@
       <img src="photos/moss.jpg" alt="">
       <div>
         <h2>Что это за сайт?</h2>
-        <p>Путеводитель по новой, филогенетической системе живого: от бактерий до динозавров и нас с вами.</p>
+        <p>Это школьный проект по биологии о том, как живые существа связаны родством и что такое клады.</p>
       </div>
     </article>
 
@@ -74,7 +68,7 @@
       <img src="photos/iguana.jpg" alt="">
       <div>
         <h2>Зачем он нужен?</h2>
-        <p>Школьная классификация устарела. Здесь — то, как биологи группируют организмы сегодня, и почему.</p>
+        <p>В школе животных делят на классы и отряды. Биологи сейчас смотрят прежде всего на общее происхождение, а на уроках об этом почти не рассказывают.</p>
       </div>
     </article>
 
@@ -82,27 +76,21 @@
       <img src="photos/turtle-reef.jpg" alt="">
       <div>
         <h2>Зачем я это делаю?</h2>
-        <p>Потому что эволюция — самая красивая история на свете, и её хочется рассказать понятно.</p>
+        <p>Мне нравится эволюция, и хочется рассказать о ней понятно.</p>
       </div>
     </article>
   </section>
 
-  <!-- ========== 4. Другие страницы ========== -->
+  <!-- ========== 4. Ссылки на разделы страницы с деревом ========== -->
   <section class="pages container">
-    <div class="pages-head">
-      <h2 class="label label-grey">Другие страницы</h2>
-      <span class="badge"><span class="badge-dot"></span>В разработке</span>
-    </div>
-
-    <ul class="pills">
-      <li><a class="pill pill-ready" href="tree.html">Древо жизни →</a></li>
-      <li><span class="pill">Вымершие клады</span></li>
-      <li><span class="pill">Глоссарий</span></li>
-      <li><span class="pill">Источники</span></li>
-      <li><span class="pill">Об авторе</span></li>
+    <h2>Что есть в разделе «Древо жизни»</h2>
+    <ul class="pages-list">
+      <li><a href="tree.html#tree">Дерево родства животных</a></li>
+      <li><a href="tree.html#ancestor">Общий предок двух видов</a></li>
+      <li><a href="tree.html#clades">Подробно о кладах</a></li>
+      <li><a href="tree.html#glossary">Словарь</a></li>
+      <li><a href="tree.html#sources">Откуда взяты данные</a></li>
     </ul>
-
-    <p class="pages-note">🌱 Серые страницы пока находятся в разработке и станут доступны немного позже.</p>
   </section>
 
   <!-- ========== 5. Три больших нумерованных блока ========== -->
@@ -118,7 +106,7 @@
       <div class="learn-grid">
         <figure class="learn-card">
           <img src="photos/chameleon.jpg" alt="Хамелеон">
-          <figcaption>Рептилии — это клада?</figcaption>
+          <figcaption>Можно ли назвать рептилий кладой</figcaption>
         </figure>
         <figure class="learn-card">
           <img src="photos/frog-eyes.jpg" alt="Лягушка">
@@ -126,11 +114,11 @@
         </figure>
         <figure class="learn-card">
           <img src="photos/mushroom.jpg" alt="Гриб во мху">
-          <figcaption>Грибы ближе к нам, чем к растениям</figcaption>
+          <figcaption>Почему грибы ближе к животным, чем к растениям</figcaption>
         </figure>
         <figure class="learn-card">
           <img src="photos/skull.jpg" alt="Череп динозавра">
-          <figcaption>Птицы — живые динозавры</figcaption>
+          <figcaption>Почему птиц относят к динозаврам</figcaption>
         </figure>
       </div>
     </article>
@@ -139,14 +127,15 @@
     <article class="block" id="clade">
       <div class="block-head">
         <span class="block-number">2.</span>
-        <h2>Что такое клада? Что, как, когда, почему?</h2>
+        <h2>Что такое клада?</h2>
       </div>
 
       <div class="two-columns">
         <p class="clade-text">
-          <b>Клада</b> — это группа, включающая общего предка и <i>всех</i> его потомков.
-          Как ветка дерева: отломишь её — и заберёшь все веточки разом.
-          Поэтому птицы оказываются внутри динозавров, а «рыбы» как отдельная группа просто исчезают.
+          <b>Кладой</b> называют общего предка и <i>всех</i> его потомков.
+          Её можно сравнить с веткой дерева: если отломить ветку, вместе с ней отломятся и все мелкие веточки.
+          Поэтому птицы относятся к динозаврам, а «рыбы» кладой не являются: от них произошли
+          наземные позвоночные, но рыбами их не называют.
         </p>
         <img class="clade-photo" src="photos/forest.jpg" alt="Туманный лес с папоротниками">
       </div>
@@ -156,13 +145,13 @@
     <article class="block" id="quiz">
       <div class="block-head">
         <span class="block-number">3.</span>
-        <h2>Интерактив: проверь своё чутьё</h2>
+        <h2>Викторина: кто кому родственник?</h2>
       </div>
 
       <div class="two-columns">
         <div class="white-card">
-          <p class="quiz-count" id="quiz-count">Вопрос 1 / 3</p>
-          <h3 class="quiz-question" id="quiz-question">Кто ближе к птицам — крокодилы или ящерицы?</h3>
+          <p class="quiz-count" id="quiz-count">Вопрос 1 из 3</p>
+          <h3 class="quiz-question" id="quiz-question">Кто ближе к птицам: крокодилы или ящерицы?</h3>
 
           <div class="quiz-options">
             <button class="quiz-option" type="button">Крокодилы</button>
@@ -171,7 +160,7 @@
 
           <div class="quiz-result" id="quiz-result" hidden>
             <p id="quiz-message"></p>
-            <button class="quiz-next" id="quiz-next" type="button">Дальше →</button>
+            <button class="quiz-next" id="quiz-next" type="button">Дальше</button>
           </div>
         </div>
 
@@ -225,28 +214,28 @@
 
   <!-- ========== 6. Источники ========== -->
   <section class="sources container" id="sources">
-    <h2 class="label">Источники</h2>
+    <h2>Источники</h2>
 
     <ul class="sources-list">
       <li>
         <span>OneZoom</span>
-        <a href="https://www.onezoom.org/" target="_blank" rel="noopener">onezoom.org ↗</a>
+        <a href="https://www.onezoom.org/" target="_blank" rel="noopener">onezoom.org</a>
       </li>
       <li>
         <span>Open Tree of Life</span>
-        <a href="https://tree.opentreeoflife.org/" target="_blank" rel="noopener">tree.opentreeoflife.org ↗</a>
+        <a href="https://tree.opentreeoflife.org/" target="_blank" rel="noopener">tree.opentreeoflife.org</a>
       </li>
       <li>
         <span>Tree of Life Web Project</span>
-        <a href="https://tolweb.org/" target="_blank" rel="noopener">tolweb.org ↗</a>
+        <a href="https://tolweb.org/" target="_blank" rel="noopener">tolweb.org</a>
       </li>
       <li>
         <span>TimeTree</span>
-        <a href="https://timetree.org/" target="_blank" rel="noopener">timetree.org ↗</a>
+        <a href="https://timetree.org/" target="_blank" rel="noopener">timetree.org</a>
       </li>
       <li>
         <span>Catalogue of Life</span>
-        <a href="https://www.catalogueoflife.org/" target="_blank" rel="noopener">catalogueoflife.org ↗</a>
+        <a href="https://www.catalogueoflife.org/" target="_blank" rel="noopener">catalogueoflife.org</a>
       </li>
     </ul>
   </section>
@@ -255,7 +244,7 @@
 
 <!-- ========== 7. Подвал ========== -->
 <footer class="footer">
-  🌿 Клада · фото: Pexels · сделано с любовью к эволюции
+  Школьный проект по биологии. Фотографии: Pexels.
 </footer>
 
 <script src="js/quiz.js"></script>

@@ -27,7 +27,7 @@ from otol import onezoom, otol  # noqa: E402
 
 TOOLS = pathlib.Path(__file__).parent
 ROOT = TOOLS.parent
-ROOT_CLADE = "Metazoa"  # корень нашего дерева
+ROOT_CLADE = "Metazoa"  # корень дерева
 
 
 def read_tsv(name, min_cols, max_cols):
@@ -99,7 +99,7 @@ def taxon_name(node_id):
 
 
 def dict_name(node_id):
-    """Название узла, если оно есть в нашем словаре клад."""
+    """Название узла, если оно есть в словаре клад."""
     name = taxon_name(node_id)
     return name if name in clade_dict else None
 
@@ -162,7 +162,7 @@ def build(node_id, par):
     merged = None
     if not is_leaf and not dict_name(node_id) and named_chain:
         # Точка ветвления без своего названия лежит внутри названной клады,
-        # и других наших видов в этой кладе нет: подписываем ветвление её именем.
+        # и других видов из списка в этой кладе нет: подписываем ветвление её именем.
         merged = named_chain.pop()
     for n in named_chain:  # «узелки»: названные клады на ветви без ветвления
         par = add_node(par, synth=n, **clade_fields(n, "exact", [n]))
