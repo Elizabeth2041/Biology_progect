@@ -7,7 +7,7 @@ cd "$(dirname "$0")"
 # Адрес, пользователь и ключ берутся из ~/.ssh/config (Host dnevnik-club).
 HOST="${DEPLOY_HOST:-dnevnik-club}"
 DEST=/var/lib/docker/volumes/gia_django_media/_data/dano
-FILES=(index.html tree.html css js data img photos)
+FILES=(index.html tree.html css js data img photos fonts)
 
 tar czf - "${FILES[@]}" | ssh "$HOST" "set -e
 T=\$(mktemp -d); tar xzf - -C \$T
